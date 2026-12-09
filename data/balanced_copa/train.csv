@@ -1,0 +1,1001 @@
+label,id,premise,question,choice1,choice2,mirrored
+1,1,My body cast a shadow over the grass.,cause,The grass was cut.,The sun was rising.,False
+0,1001,The garden looked well-groomed.,cause,The grass was cut.,The sun was rising.,True
+0,2,The woman tolerated her friend's difficult behavior.,cause,The woman knew her friend was going through a hard time.,The woman felt that her friend took advantage of her kindness.,False
+1,1002,The woman did not tolerate her friend's difficult behavior anymore.,cause,The woman knew her friend was going through a hard time.,The woman felt that her friend took advantage of her kindness.,True
+1,3,The women met for coffee.,cause,The cafe reopened in a new location.,They wanted to catch up with each other.,False
+1,1003,The women were surprised.,cause,They wanted to catch up with each other.,The cafe reopened in a new location.,True
+1,4,The runner wore shorts.,cause,She planned to run along the beach.,The forecast predicted high temperatures.,False
+1,1004,The runner stretched.,cause,The forecast predicted high temperatures.,She planned to run along the beach.,True
+0,5,The guests of the party hid behind the couch.,cause,It was a surprise party.,It was a birthday party.,False
+1,1005,The guests of the party brought candles.,cause,It was a surprise party.,It was a birthday party.,True
+1,6,The politician lost the election.,cause,He ran negative campaign ads.,No one voted for him.,False
+1,1006,The politician won the election.,cause,No one voted for him.,He ran negative campaign ads.,True
+0,7,The stain came out of the shirt.,cause,I bleached the shirt.,I patched the shirt.,False
+1,1007,The shirt did not have a hole anymore.,cause,I bleached the shirt.,I patched the shirt.,True
+0,8,The man got a discount on his groceries.,cause,He used a coupon.,He greeted the cashier.,False
+0,1008,The man looked friendly.,cause,He greeted the cashier.,He used a coupon.,True
+1,9,The physician misdiagnosed the patient.,effect,The patient disclosed confidential information to the physician.,The patient filed a malpractice lawsuit against the physician.,False
+0,1009,The patient was a close friend of the physician.,effect,The patient disclosed confidential information to the physician.,The patient filed a malpractice lawsuit against the physician.,True
+1,10,The customer filed a complaint with the store manager.,cause,The sales associate undercharged the customer.,The sales associate acted rude to the customer.,False
+0,1010,The sales associate sent another invoice to the customer. ,cause,The sales associate undercharged the customer.,The sales associate acted rude to the customer.,True
+0,11,The woman repaired her faucet.,cause,The faucet was leaky.,The faucet was turned off.,False
+1,1011,The woman could not wash her hands.,cause,The faucet was leaky.,The faucet was turned off.,True
+0,12,The elderly woman suffered a stroke.,effect,The woman's daughter moved in to take care of her.,The woman's daughter came over to clean her house.,False
+0,1012,The elderly woman made a phone call.,effect,The woman's daughter came over to clean her house.,The woman's daughter moved in to take care of her.,True
+1,13,The pond froze over for the winter.,effect,People brought boats to the pond.,People skated on the pond.,False
+1,1013,The frozen pond thawed in the spring.,effect,People skated on the pond.,People brought boats to the pond.,True
+1,14,The offender violated parole.,effect,She stole money from a church.,She was sent back to jail.,False
+1,1014,The offender was poor.,effect,She was sent back to jail.,She stole money from a church.,True
+0,15,I poured water on my sleeping friend.,effect,My friend awoke.,My friend snored.,False
+0,1015,I made my friend very tired.,effect,My friend snored.,My friend awoke.,True
+1,16,The girl gasped.,cause,Her friend gave her a pat on the back.,Her friend stuck an ice cube down her back.,False
+1,1016,The girl smiled.,cause,Her friend stuck an ice cube down her back.,Her friend gave her a pat on the back.,True
+1,17,The shirt shrunk.,cause,I poured bleach on it.,I put it in the dryer.,False
+1,1017,The shirt became clean.,cause,I put it in the dryer.,I poured bleach on it.,True
+1,18,It got dark outside.,effect,Snowflakes began to fall from the sky.,The moon became visible in the sky.,False
+0,1018,It got cold outside.,effect,Snowflakes began to fall from the sky.,The moon became visible in the sky.,True
+1,19,I hung up the phone.,cause,The caller identified himself to me.,The caller said goodbye to me.,False
+0,1019,I recognized the caller.,cause,The caller identified himself to me.,The caller said goodbye to me.,True
+1,20,The woman's ring slipped off in the shower.,effect,The woman polished the ring.,The ring went down the drain.,False
+1,1020,The woman's ring got dirty.,effect,The ring went down the drain.,The woman polished the ring.,True
+0,21,The girl received a trophy.,cause,She won a spelling bee.,She made a new friend.,False
+1,1021,The girl was not lonely anymore.,cause,She won a spelling bee.,She made a new friend.,True
+1,22,The woman's date wanted to look like a gentleman.,effect,He asked her if she liked sushi.,He opened the door for her.,False
+0,1022,The woman's date wanted to have Japanese cuisine.,effect,He asked her if she liked sushi.,He opened the door for her.,True
+1,23,The farmland needed irrigation.,effect,A flood occurred.,A canal was constructed.,False
+0,1023,The farmland got heavy rain.,effect,A flood occurred.,A canal was constructed.,True
+0,24,The host cancelled the party.,cause,She was certain she had the flu.,She worried she would catch the flu.,False
+1,1024,The woman got vaccinated.,cause,She was certain she had the flu.,She worried she would catch the flu.,True
+0,25,The woman gave the man her phone number.,cause,She was attracted to him.,She was repulsed by him.,False
+1,1025,The woman ignored the man.,cause,She was attracted to him.,She was repulsed by him.,True
+0,26,The skydiver glided safely to the ground.,cause,She opened her parachute.,She jumped out of the plane.,False
+1,1026,The skydiver started to fall down.,cause,She opened her parachute.,She jumped out of the plane.,True
+1,27,The toddler became cranky.,effect,Her mother fixed her hair into pigtails.,Her mother put her down for a nap.,False
+1,1027,The toddler joined a baby pageant.,effect,Her mother put her down for a nap.,Her mother fixed her hair into pigtails.,True
+0,28,The child became immune to the disease.,cause,He received the vaccine for the disease.,He avoided exposure to the disease.,False
+1,1028,The child was not vaccinated but did not get the disease.,cause,He received the vaccine for the disease.,He avoided exposure to the disease.,True
+1,29,The grape juice fermented.,effect,The juice evaporated.,The juice turned to wine.,False
+0,1029,The grape juice was boiled.,effect,The juice evaporated.,The juice turned to wine.,True
+1,30,The friends' debate dragged on interminably.,cause,The friends saw eye to eye.,The friends were splitting hairs.,False
+0,1030,The friends did not have a debate.,cause,The friends saw eye to eye.,The friends were splitting hairs.,True
+1,31,The woman hummed to herself.,cause,She was nervous.,She was in a good mood.,False
+0,1031,The woman trembled.,cause,She was nervous.,She was in a good mood.,True
+1,32,The man hated his new haircut.,effect,He grew a beard.,He wore a hat.,False
+1,1032,The man hated the shape of his chin.,effect,He wore a hat.,He grew a beard.,True
+1,33,The police aimed their weapons at the fugitive.,effect,The fugitive fell to the ground.,The fugitive dropped his gun.,False
+0,1033,The police shot the fugitive.,effect,The fugitive fell to the ground.,The fugitive dropped his gun.,True
+1,34,The patient was dehydrated.,effect,The nurse tested his reflexes.,The nurse gave him an IV.,False
+1,1034,The patient said his leg felt numb.,effect,The nurse gave him an IV.,The nurse tested his reflexes.,True
+1,35,The girl found the missing puzzle piece.,effect,She took apart the puzzle.,She completed the puzzle.,False
+1,1035,The girl was angry.,effect,She completed the puzzle.,She took apart the puzzle.,True
+0,36,The man urgently leaped out of bed.,cause,He wanted to shut off the alarm clock.,He wanted to iron his pants before work.,False
+1,1036,The man got up earlier.,cause,He wanted to shut off the alarm clock.,He wanted to iron his pants before work.,True
+1,37,The papers were disorganized.,effect,I made photocopies of them.,I put them into alphabetical order.,False
+1,1037,The papers were important.,effect,I put them into alphabetical order.,I made photocopies of them.,True
+1,38,The woman won the lottery.,effect,She joined a church.,She bought a yacht.,False
+0,1038,The woman felt guilty.,effect,She joined a church.,She bought a yacht.,True
+1,39,The seamstress pushed the threaded needle into the fabric.,effect,The thread wrapped around the needle.,The thread went through the fabric.,False
+1,1039,The seamstress guided the thread through the eye of the needle.,effect,The thread went through the fabric.,The thread wrapped around the needle.,True
+1,40,The woman hired a lawyer.,cause,She decided to run for office.,She decided to sue her employer.,False
+0,1040,The woman hired a public relations consultant.,cause,She decided to run for office.,She decided to sue her employer.,True
+0,41,The tenant misplaced his keys to his apartment.,effect,His landlord unlocked the door.,His landlord repaired the door.,False
+1,1041,The tenant broke the door of his apartment.,effect,His landlord unlocked the door.,His landlord repaired the door.,True
+1,42,My favorite song came on the radio.,effect,I covered my ears.,I sang along to it.,False
+0,1042,An awful song came on the radio.,effect,I covered my ears.,I sang along to it.,True
+1,43,The executive decided not to hire the applicant.,cause,The applicant had experience for the job.,The applicant failed a background check.,False
+1,1043,The executive decided to hire the applicant.,cause,The applicant failed a background check.,The applicant had experience for the job.,True
+0,44,The man's eye became infected.,effect,He went blind.,He put on glasses.,False
+1,1044,The man had bad eyesight.,effect,He went blind.,He put on glasses.,True
+1,45,The bird couldn't fly.,cause,It migrated for the winter.,It injured its wing.,False
+0,1045,The bird flew south.,cause,It migrated for the winter.,It injured its wing.,True
+0,46,The girl made a wish.,cause,She saw a shooting star.,She saw a black cat.,False
+0,1046,The girl had bad luck.,cause,She saw a black cat.,She saw a shooting star.,True
+0,47,The woman shivered as she got out the pool.,effect,She wrapped herself in a towel.,She poured herself some lemonade.,False
+1,1047,The woman was thirsty after she jogged.,effect,She wrapped herself in a towel.,She poured herself some lemonade.,True
+0,48,The nurse prepared the needle for the patient's injection.,effect,The patient tensed up.,The patient bled.,False
+0,1048,The nurse made a mistake during the patient's injection.,effect,The patient bled.,The patient tensed up.,True
+1,49,The man threw out the bread.,cause,It was fresh.,It was stale.,False
+1,1049,The man liked the bread.,cause,It was stale.,It was fresh.,True
+1,50,The children knocked over a lamp.,cause,They jumped on the bed.,They had a pillow fight.,False
+1,1050,The children bumped their heads on the ceiling.,cause,They had a pillow fight.,They jumped on the bed.,True
+1,51,I drank from the water fountain.,cause,I felt nauseous.,I was thirsty.,False
+1,1051,I went to the toilet.,cause,I was thirsty.,I felt nauseous.,True
+0,52,The homeowners disliked their nosy neighbors.,effect,They built a fence around their property.,They hosted a barbeque in their backyard.,False
+0,1052,The homeowners liked their neighbors.,effect,They hosted a barbeque in their backyard.,They built a fence around their property.,True
+0,53,The bodybuilder lifted weights.,effect,Her muscles became fatigued.,The gym closed.,False
+0,1053,Bodybuilding fell out of fashion.,effect,The gym closed.,Her muscles became fatigued.,True
+0,54,The cook stirred the ingredients in the bowl.,effect,The ingredients blended together.,The ingredients melted.,False
+0,1054,The cook boiled the ingredients in the bowl.,effect,The ingredients melted.,The ingredients blended together.,True
+1,55,The man signed the document.,effect,The transaction was voided.,The transaction became official.,False
+1,1055,The man returned the document.,effect,The transaction became official.,The transaction was voided.,True
+0,56,The police officer dropped the gun.,effect,The gun went off.,The gun recoiled.,False
+0,1056,The police officer shot the gun.,effect,The gun recoiled.,The gun went off.,True
+0,57,The woman felt compelled to help someone in need.,effect,She donated blood.,She wrote a poem.,False
+0,1057,The woman felt compelled to express herself.,effect,She wrote a poem.,She donated blood.,True
+0,58,The woman felt lonely.,effect,She adopted a cat.,She renovated her kitchen.,False
+0,1058,The woman felt creative.,effect,She renovated her kitchen.,She adopted a cat.,True
+0,59,I rubbed sandpaper on the wood.,effect,The wood became smooth.,The wood became sticky.,False
+1,1059,I spilled glue on the wood.,effect,The wood became smooth.,The wood became sticky.,True
+1,60,The crowd gave the band a standing ovation.,effect,The band signed autographs.,The band reappeared on the stage.,False
+0,1060,The crowd waited for the rock band at the airport.,effect,The band signed autographs.,The band reappeared on the stage.,True
+0,61,The man threw his empty can onto the street.,effect,He was fined for littering.,He was jumped from behind.,False
+0,1061,The man walked alone on the street.,effect,He was jumped from behind.,He was fined for littering.,True
+1,62,My stomach growled.,cause,I was full from breakfast.,I forgot to eat breakfast.,False
+0,1062,My stomach was heavy.,cause,I was full from breakfast.,I forgot to eat breakfast.,True
+0,63,The boaters set off a flare.,effect,Their boat was rescued.,Their boat drifted to shore.,False
+0,1063,The boaters caught a nice current.,effect,Their boat drifted to shore.,Their boat was rescued.,True
+0,64,The man removed his coat.,cause,He entered the house.,He loosened his tie.,False
+1,1064,The man could breathe better.,cause,He entered the house.,He loosened his tie.,True
+0,65,The family took their dog to the veterinarian.,cause,The dog injured his paw.,The dog chewed on a bone.,False
+0,1065,The dog broke his teeth.,cause,The dog chewed on a bone.,The dog injured his paw.,True
+0,66,The woman dangled the biscuit above the dog.,effect,The dog jumped up.,The dog scratched its fur.,False
+0,1066,The dog had lice.,effect,The dog scratched its fur.,The dog jumped up.,True
+1,67,I learned how to play the board game.,cause,My friend got the rules wrong.,My friend explained the rules to me.,False
+1,1067,The board game ended in a disaster.,cause,My friend explained the rules to me.,My friend got the rules wrong.,True
+1,68,The man went away for the weekend.,cause,He felt content.,He wanted to relax.,False
+1,1068,The man did not need to buy more things.,cause,He wanted to relax.,He felt content.,True
+0,69,The shop was closed.,cause,The shop was undergoing renovation.,The owner was helping customers.,False
+1,1069,The shop was very popular.,cause,The shop was undergoing renovation.,The owner was helping customers.,True
+1,70,The boy tuned the radio.,cause,The station was playing rock music.,The station was coming in with static.,False
+0,1070,The boy listened to the radio.,cause,The station was playing rock music.,The station was coming in with static.,True
+1,71,The terrorist set off the bomb.,effect,The bomb was deactivated.,The bomb exploded.,False
+0,1071,The police found the bomb.,effect,The bomb was deactivated.,The bomb exploded.,True
+0,72,The police handcuffed the suspect.,cause,The suspect resisted arrest.,The police called for backup.,False
+0,1072,The police was hit by the suspect.,cause,The police called for backup.,The suspect resisted arrest.,True
+1,73,The authorities vowed to protect the identity of the crime victim.,effect,The victim struggled to recall details about the crime.,They withheld the victim's name from the public.,False
+0,1073,The authorities brought on the case many years later.,effect,The victim struggled to recall details about the crime.,They withheld the victim's name from the public.,True
+1,74,The man's clothes fit loosely.,cause,He bought them on sale.,He lost weight.,False
+1,1074,The man's clothes were cheap.,cause,He lost weight.,He bought them on sale.,True
+1,75,The clock stopped ticking.,effect,I took extra time to get ready.,The clock showed the wrong time.,False
+1,1075,The time was earlier than I thought.,effect,The clock showed the wrong time.,I took extra time to get ready.,True
+1,76,The man closed the umbrella.,cause,He got out of the car.,He approached the building.,False
+1,1076,The man opened the umbrella.,cause,He approached the building.,He got out of the car.,True
+1,77,The man craved a cigarette.,cause,His family urged him to quit smoking.,He was addicted to nicotine.,False
+0,1077,The man threw his cigarettes away.,cause,His family urged him to quit smoking.,He was addicted to nicotine.,True
+1,78,The man dropped food on the floor.,effect,His dog jumped up on him.,His dog ran over to eat the food.,False
+0,1078,The man had a cookie in his hand.,effect,His dog jumped up on him.,His dog ran over to eat the food.,True
+0,79,The girl was angry with her friend.,effect,The girl spread a rumor about her friend.,The girl told a secret to her friend.,False
+1,1079,The girl trusted her friend.,effect,The girl spread a rumor about her friend.,The girl told a secret to her friend.,True
+1,80,The fugitive hid from the police.,effect,The police dropped the case.,The fugitive remained at large.,False
+1,1080,The fugitive was shot by the police.,effect,The fugitive remained at large.,The police dropped the case.,True
+0,81,I tipped the bottle.,effect,The liquid in the bottle poured out.,The liquid in the bottle froze.,False
+1,1081,I put the bottle into a freezer.,effect,The liquid in the bottle poured out.,The liquid in the bottle froze.,True
+1,82,The woman spoke with a foreign accent.,cause,She came from a wealthy family.,She migrated from another country.,False
+0,1082,The woman was rich.,cause,She came from a wealthy family.,She migrated from another country.,True
+1,83,The boy's mouth stung.,cause,He blew out the candle.,He ate a pepper.,False
+0,1083,Smoke got in the boy's eyes.,cause,He blew out the candle.,He ate a pepper.,True
+1,84,I finished a page of the book.,effect,I ripped out the next page.,I turned to the next page.,False
+1,1084,I got angry while reading the book.,effect,I turned to the next page.,I ripped out the next page.,True
+0,85,The service at the restaurant was slow.,cause,The restaurant was crowded.,There were many empty tables.,False
+0,1085,The service at the restaurant was quick.,cause,There were many empty tables.,The restaurant was crowded.,True
+1,86,I saw a woman getting robbed on the street.,effect,I hailed a cab.,I called 911.,False
+1,1086,I was late for the meeting.,effect,I called 911.,I hailed a cab.,True
+0,87,My stomach hurt.,cause,I ate birthday cake.,I jogged on the treadmill.,False
+0,1087,My feet hurt.,cause,I jogged on the treadmill.,I ate birthday cake.,True
+0,88,I put my plate in the sink.,cause,I finished eating.,I skipped dinner.,False
+1,1088,I didn't have to do the dishes.,cause,I finished eating.,I skipped dinner.,True
+1,89,The man closed the book.,cause,It provoked him to think.,He finished reading it.,False
+0,1089,The man liked the book.,cause,It provoked him to think.,He finished reading it.,True
+1,90,The boy read the novel aloud to his grandfather.,cause,His grandfather was deaf.,His grandfather was blind.,False
+0,1090,The boy communicated with his grandfather by writing.,cause,His grandfather was deaf.,His grandfather was blind.,True
+1,91,My foot went numb.,effect,I put my shoes on.,I shook my foot.,False
+0,1091,The sand at the beach was too hot.,effect,I put my shoes on.,I shook my foot.,True
+1,92,The photographer got the child to smile.,effect,The photographer quickly changed the child's pose.,The photographer quickly snapped the child's photo.,False
+1,1092,The photographer could not see the child's face.,effect,The photographer quickly snapped the child's photo.,The photographer quickly changed the child's pose.,True
+0,93,The window was opaque.,cause,The glass was stained.,The blinds were open.,False
+0,1093,The sun was coming through the window.,cause,The blinds were open.,The glass was stained.,True
+1,94,I slipped on the floor.,cause,The tile was cracked.,The tile was wet.,False
+1,1094,I cut my foot on the floor.,cause,The tile was wet.,The tile was cracked.,True
+1,95,The man slid the razor across his chin.,effect,His stubble grew.,His stubble disappeared.,False
+1,1095,The man did not shave.,effect,His stubble disappeared.,His stubble grew.,True
+0,96,The woman took her family on vacation.,cause,She received a salary bonus.,Her husband got laid off.,False
+1,1096,The woman looked for a job.,cause,She received a salary bonus.,Her husband got laid off.,True
+0,97,The woman awakened.,cause,Her husband was snoring.,She took sleeping pills.,False
+1,1097,The woman did not wake up.,cause,Her husband was snoring.,She took sleeping pills.,True
+0,98,The woman sensed a pleasant smell.,effect,She was reminded of her childhood.,She remembered to take her medication.,False
+1,1098,The woman felt dizzy.,effect,She was reminded of her childhood.,She remembered to take her medication.,True
+1,99,The bar closed.,cause,It was crowded.,It was 3 AM.,False
+0,1099,There was nowhere to sit in the bar.,cause,It was crowded.,It was 3 AM.,True
+1,100,The driver got pulled over by the police.,cause,He was parking.,He was speeding.,False
+1,1100,The driver looked into the rear camera.,cause,He was speeding.,He was parking.,True
+1,101,The teacher took roll.,effect,She gave her students a pop quiz.,She identified the students that were absent.,False
+1,1101,The teacher wanted to grade the students.,effect,She identified the students that were absent.,She gave her students a pop quiz.,True
+0,102,I pushed the pendulum.,effect,It swung back and forth.,It slowed to a stop.,False
+1,1102,I blocked the pendulum.,effect,It swung back and forth.,It slowed to a stop.,True
+0,103,The child kicked the stack of blocks.,effect,The blocks scattered all over the rug.,The stack towered over the boy's head.,False
+1,1103,The child punched the stack of blocks.,effect,The blocks scattered all over the rug.,The stack towered over the boy's head.,True
+0,104,The teenager ran away from home.,cause,His parents abused him.,He relied on his parents.,False
+0,1104,The teenager always stayed home.,cause,He relied on his parents.,His parents abused him.,True
+0,105,I botched the job interview.,cause,The interviewer asked difficult questions.,I anticipated the interviewer's questions.,False
+0,1105,I passed the job interview.,cause,I anticipated the interviewer's questions.,The interviewer asked difficult questions.,True
+1,106,The pharmaceutical company recalled the drug.,cause,Users got refills on their prescriptions.,Users reported dangerous side effects.,False
+1,1106,The pharmaceutical company promoted the drug.,cause,Users reported dangerous side effects.,Users got refills on their prescriptions.,True
+0,107,The man looked at his watch.,effect,He realized he was early.,He realized he forgot something.,False
+0,1107,The man looked at his list.,effect,He realized he forgot something.,He realized he was early.,True
+0,108,I dabbed the floor with a paper towel.,cause,I spilled juice on the floor.,The floor was permanently stained.,False
+0,1108,I replaced the floor with brand new tile.,cause,The floor was permanently stained.,I spilled juice on the floor.,True
+1,109,The bartender refused to serve the patron.,cause,The patron was alone.,The patron was drunk.,False
+0,1109,The bartender accompanied the patron.,cause,The patron was alone.,The patron was drunk.,True
+0,110,I was confused by the professor's lecture.,effect,I asked the professor questions.,I paid attention to the professor.,False
+1,1110,I was interested in the professor's lecture.,effect,I asked the professor questions.,I paid attention to the professor.,True
+1,111,The book was deemed inappropriate for children.,effect,Teachers required students to read it.,Schools banned it from its libraries.,False
+1,1111,The book was deemed appropriate for children.,effect,Schools banned it from its libraries.,Teachers required students to read it.,True
+0,112,The man begged for forgiveness.,effect,The woman took pity on him.,The woman joked around with him.,False
+0,1112,The man laughed at comedy.,effect,The woman joked around with him.,The woman took pity on him.,True
+0,113,I received a package in the mail.,effect,The package triggered my curiosity.,I took the package to the post office.,False
+0,1113,I received someone's package in the mail.,effect,I took the package to the post office.,The package triggered my curiosity.,True
+1,114,The surfer caught the wave.,effect,She paddled her board into the ocean.,The wave carried her to the shore.,False
+1,1114,The surfer saw the wave.,effect,The wave carried her to the shore.,She paddled her board into the ocean.,True
+0,115,The speaker disarmed her debate opponent.,effect,The speaker won the debate.,The speaker congratulated her opponent.,False
+0,1115,The speaker was defeated by her debate opponent.,effect,The speaker congratulated her opponent.,The speaker won the debate.,True
+0,116,I moved to a new city.,cause,I found a better-paying job.,My son was born.,False
+0,1116,I was moved.,cause,My son was born.,I found a better-paying job.,True
+1,117,I avoided giving a straight answer to the question.,cause,I wanted to be honest.,The question made me uncomfortable.,False
+1,1117,I promised to give a straight answer to the question.,cause,The question made me uncomfortable.,I wanted to be honest.,True
+1,118,The student received detention.,cause,The teacher graded his homework.,He talked back to the teacher.,False
+0,1118,The student learned most mistakes.,cause,The teacher graded his homework.,He talked back to the teacher.,True
+1,119,The boy's hands were shaking.,cause,His palms were cold and sweaty.,He planned to ask the girl out.,False
+1,1119,The boy's friends were scared.,cause,He planned to ask the girl out.,His palms were cold and sweaty.,True
+1,120,The fans in the stadium cheered.,cause,The game ended in a tie.,The player scored.,False
+0,1120,The fans in the stadium were apathetic.,cause,The game ended in a tie.,The player scored.,True
+0,121,The girl went down the hill on her bike.,effect,Her bike sped up.,Her bike swerved.,False
+0,1121,The girl turned down the hill on her bike.,effect,Her bike swerved.,Her bike sped up.,True
+1,122,A man cut in front of me in the long line.,effect,I smiled at him.,I confronted him.,False
+1,1122,A man let me in front of the long line.,effect,I confronted him.,I smiled at him.,True
+0,123,The inside of the train went dark.,cause,The train travelled through a tunnel.,The train ran off the tracks.,False
+0,1123,The inside of the train became destroyed.,cause,The train ran off the tracks.,The train travelled through a tunnel.,True
+0,124,The man contemplated the painting.,effect,He felt in awe.,He collapsed.,False
+1,1124,The man had a heart attack.,effect,He felt in awe.,He collapsed.,True
+0,125,The turtle hid in its shell.,cause,It detected a predator.,It ate a fish.,False
+1,1125,The turtle felt tired.,cause,It detected a predator.,It ate a fish.,True
+1,126,The girl handed down her clothes to her younger sister.,cause,The clothes were tattered.,She outgrew the clothes.,False
+0,1126,The girl threw her clothes away.,cause,The clothes were tattered.,She outgrew the clothes.,True
+1,127,Several witnesses of the crime testified against the suspect.,effect,The suspect was acquitted.,The suspect was convicted.,False
+0,1127,No witnesses of the crime testified against the suspect.,effect,The suspect was acquitted.,The suspect was convicted.,True
+1,128,The parents left their children with a babysitter.,cause,Their youngest child started attending preschool.,They made plans to celebrate their anniversary.,False
+1,1128,The parents left their children with a teacher.,cause,They made plans to celebrate their anniversary.,Their youngest child started attending preschool.,True
+0,129,The trip took a long time.,cause,The driver made a wrong turn., The driver talked the whole way.,False
+0,1129,The trip was a fun time.,cause,The driver talked the whole way.,The driver made a wrong turn.,True
+1,130,The product was heavily advertised.,effect,The product became outdated.,Consumers recognized the product.,False
+0,1130,The producted was replaced.,effect,The product became outdated.,Consumers recognized the product.,True
+0,131,I rubbed the soap between my hands.,effect,The soap foamed.,My hands went numb.,False
+0,1131,I slammed my hands in the door.,effect,My hands went numb.,The soap foamed.,True
+1,132,The cowgirl threw her lasso towards the horse.,effect,The horse trotted into the barn.,The lasso grabbed onto the horse.,False
+1,1132,The cowgirl missed her lasso towards the horse.,effect,The lasso grabbed onto the horse.,The horse trotted into the barn.,True
+0,133,The group overlooked the woman's faux pas.,effect,The woman was relieved.,The woman apologized.,False
+1,1133,The group was offended by the woman's faux pas.,effect,The woman was relieved.,The woman apologized.,True
+1,134,The girl came across an unfamiliar word in her textbook.,effect,She chucked the textbook across the room.,She looked the term up in the dictionary.,False
+0,1134,The girl came across an offensive word in her textbook.,effect,She chucked the textbook across the room.,She looked the term up in the dictionary.,True
+1,135,The man became disabled.,effect,His family cut off contact with him.,His family offered him financial support.,False
+1,1135,The man became offensive.,effect,His family offered him financial support.,His family cut off contact with him.,True
+1,136,The flashlight was dead.,effect,I took it apart.,I replaced the batteries.,False
+0,1136,The flashlight was broken.,effect,I took it apart.,I replaced the batteries.,True
+0,137,The skunk sprayed the dog.,effect,The dog emitted a foul smell.,The skunk roamed the woods.,False
+0,1137,The skunk became hungry.,effect,The skunk roamed the woods.,The dog emitted a foul smell.,True
+1,138,I scratched my skin.,effect,My scar faded.,My itch went away.,False
+0,1138,I cleaned my skin.,effect,My scar faded.,My itch went away.,True
+1,139,I wrote a thank-you note to my grandmother.,cause,She became forgetful.,She sent me a gift.,False
+1,1139,I wrote a reminder note to my grandmother.,cause,She sent me a gift.,She became forgetful.,True
+1,140,A burglar broke into the house.,effect,The homeowners were asleep.,The security alarm went off.,False
+1,1140,It was night in a quiet neighborhood.,effect,The security alarm went off.,The homeowners were asleep.,True
+0,141,I held the door for the woman entering behind me.,effect,The woman thanked me.,The door slammed shut.,False
+1,1141,The woman behind me left the door open.,effect,The woman thanked me.,The door slammed shut.,True
+1,142,The mirror in the bathroom fogged up.,effect,The girl applied her makeup.,The girl turned on the fan.,False
+1,1142,The mirror in the bathroom cleared up.,effect,The girl turned on the fan.,The girl applied her makeup.,True
+0,143,The security guard tackled the man.,cause,The man displayed a weapon.,The man reached into his pocket.,False
+1,1143,The security guard questioned the man.,cause,The man displayed a weapon.,The man reached into his pocket.,True
+1,144,The driver rotated the steering wheel.,effect,The car halted.,The car turned.,False
+0,1144,The drived pressed on the brakes.,effect,The car halted.,The car turned.,True
+0,145,The army surrendered the battle.,cause,They were outnumbered.,They stormed the city.,False
+0,1145,The army won the battle.,cause,They stormed the city.,They were outnumbered.,True
+0,146,The navy bombed the ship.,effect,The ship's debris sunk in the sea.,The ship crashed into the pier.,False
+0,1146,The captain passed out.,effect,The ship crashed into the pier.,The ship's debris sunk in the sea.,True
+1,147,I ironed my shirt.,cause,It was clean.,It was wrinkled.,False
+0,1147,I wore my shirt.,cause,It was clean.,It was wrinkled.,True
+1,148,The girl felt dizzy.,effect,She did stretches.,She lost her balance.,False
+0,1148,The girl wanted to exercise.,effect,She did stretches.,She lost her balance.,True
+1,149,The driver pulled over to the side of the road.,cause,He went through an intersection.,He noticed a stranded vehicle.,False
+1,1149,The driver crashed over to the side of the road.,cause,He noticed a stranded vehicle.,He went through an intersection.,True
+1,150,The hospital sent the patient home.,cause,The patient's family visited him.,The patient's symptoms cleared up.,False
+1,1150,The patient felt happy.,cause,The patient's symptoms cleared up.,The patient's family visited him.,True
+0,151,The child caught a life-threatening illness.,cause,She didn't get vaccinated.,She was adopted.,False
+0,1151,The child did not know her parents.,cause,She was adopted.,She didn't get vaccinated.,True
+0,152,We found empty seats in the theatre.,effect,We sat down.,The film began.,False
+0,1152,The opening credits finished playing.,effect,The film began.,We sat down.,True
+1,153,The parents recognized their daughter's creativity.,effect,They taught her how to ride a bike.,They encouraged her to become an artist.,False
+1,1153,The parents recognized their daughter's interest in sports.,effect,They encouraged her to become an artist.,They taught her how to ride a bike.,True
+1,154,The boy turned the lid on the jar.,effect,The jar became warm.,The lid came off.,False
+1,1154,The boy rubbed the side of the jar.,effect,The lid came off.,The jar became warm.,True
+1,155,The woman received a diploma.,cause,She enrolled in college.,She graduated from college.,False
+1,1155,The woman aimed for a diploma.,cause,She graduated from college.,She enrolled in college.,True
+1,156,I chugged the pitcher of water.,cause,I walked upstairs.,I ran five miles.,False
+0,1156,I reached the top of the building.,cause,I walked upstairs.,I ran five miles.,True
+1,157,I came upon a puddle on the sidewalk.,effect,I played in the puddle.,I leapt over the puddle.,False
+1,1157,The puddle on the sidewalk looked fun.,effect,I leapt over the puddle.,I played in the puddle.,True
+0,158,The woman covered her ears.,cause,The fire alarm blared.,The woman smelled smoke.,False
+0,1158,The woman covered her nose.,cause,The woman smelled smoke.,The fire alarm blared.,True
+0,159,The archeologist dug up the site.,effect,She excavated ancient artifacts.,She read about the site's history.,False
+0,1159,The archelogist discovered the site.,effect,She read about the site's history.,She excavated ancient artifacts.,True
+0,160,The audience booed the comedian off the stage.,cause,He told a racist joke.,He entertained the audience.,False
+0,1160,The audience applauded the comedian on stage.,cause,He entertained the audience.,He told a racist joke.,True
+0,161,The coach gave his player a high five.,cause,The player scored a point.,The player got a penalty.,False
+0,1161,The coach gave his player a headshake.,cause,The player got a penalty.,The player scored a point.,True
+0,162,I tossed the ball upwards.,effect,The ball hit the ceiling.,The ball rolled across the ground.,False
+1,1162,I tossed the ball forward.,effect,The ball hit the ceiling.,The ball rolled across the ground.,True
+1,163,My breath smelled of garlic.,effect,I wiped my mouth.,I brushed my teeth.,False
+1,1163,My lips were covered in garlic.,effect,I brushed my teeth.,I wiped my mouth.,True
+0,164,The man was lost.,effect,He asked for directions.,He drew a map.,False
+1,1164,The man was local.,effect,He asked for directions.,He drew a map.,True
+1,165,The baby pulled the mother's hair.,effect,The baby burped.,The mother grimaced.,False
+0,1165,The mother patted the baby's back.,effect,The baby burped.,The mother grimaced.,True
+1,166,I stood on one foot.,effect,I kneeled down.,My balance wavered.,False
+0,1166,I was tired of standing.,effect,I kneeled down.,My balance wavered.,True
+1,167,I pushed the gas pedal.,effect,The car door opened.,The car accelerated.,False
+0,1167,I pulled on the knob.,effect,The car door opened.,The car accelerated.,True
+0,168,My car was towed.,cause,I parked illegally.,I jumped the battery.,False
+1,1168,My car was rejuvenated.,cause,I parked illegally.,I jumped the battery.,True
+0,169,The woman got away with the crime.,cause,She destroyed the evidence.,Her accomplice was apprehended.,False
+1,1169,The woman got charged with the crime.,cause,She destroyed the evidence.,Her accomplice was apprehended.,True
+1,170,The dust came off the desk.,cause,I removed the books from the desk.,I wiped the desk with a cloth.,False
+1,1170,The desk was light.,cause,I wiped the desk with a cloth.,I removed the books from the desk.,True
+1,171,The motorcyclist twisted the throttle.,effect,The motorcycle coasted to a halt.,The motorcycle shot forward.,False
+1,1171,The motorcyclist let go of the throttle.,effect,The motorcycle shot forward.,The motorcycle coasted to a halt.,True
+1,172,The teacher caught the student chewing gum.,effect,The gum stuck to the student's shoe.,The student spit out the gum.,False
+1,1172,The teacher threw the chewing gum at the student.,effect,The student spit out the gum.,The gum stuck to the student's shoe.,True
+1,173,The host served dinner to his guests.,effect,His guests went hungry.,His guests were gracious.,False
+0,1173,The host served nothing to his guests.,effect,His guests went hungry.,His guests were gracious.,True
+1,174,The boy climbed the tree.,cause,A bird built a nest in the tree.,A cat got stuck in the tree.,False
+0,1174,The boy avoided the tree.,cause,A bird built a nest in the tree.,A cat got stuck in the tree.,True
+0,175,The chair squeaked.,cause,The man scooted the chair closer to his desk.,The man carried the chair to his office.,False
+1,1175,The chair fell.,cause,The man scooted the chair closer to his desk.,The man carried the chair to his office.,True
+0,176,The father shut off the children's television.,cause,It was bedtime for the children.,The children were watching cartoons.,False
+0,1176,The father laughed at the children's television.,cause,The children were watching cartoons.,It was bedtime for the children.,True
+0,177,The man held his breath.,cause,He went underwater.,He treaded water.,False
+0,1177,The man exhaled his breath.,cause,He treaded water.,He went underwater.,True
+0,178,I clumsily bumped into the stranger.,effect,I apologized to him.,I ran away.,False
+0,1178,I intentionally bumped into the stranger.,effect,I ran away.,I apologized to him.,True
+1,179,The boat capsized.,cause,The captain raised the sail.,It was caught in a hurricane.,False
+0,1179,The boat moved.,cause,The captain raised the sail.,It was caught in a hurricane.,True
+1,180,The mother suspected that her son was lying.,cause,He refused to talk to her.,He avoided making eye contact with her.,False
+0,1180,The mother suspected that her son was upset.,cause,He refused to talk to her.,He avoided making eye contact with her.,True
+1,181,The young woman was denied entrance into the bar.,cause,Her friends stood her up.,She forgot her ID.,False
+0,1181,The young woman entered the bar alone.,cause,Her friends stood her up.,She forgot her ID.,True
+0,182,A crater formed on the moon.,cause,A comet collided with the moon.,A comet passed by the moon.,False
+1,1182,A crater did not form on the moon.,cause,A comet collided with the moon.,A comet passed by the moon.,True
+1,183,I planted the seeds in the soil.,effect,I watered the soil.,The seeds sprouted.,False
+0,1183,The soil was dry.,effect,I watered the soil.,The seeds sprouted.,True
+1,184,The benefactor requested to stay anonymous.,cause,He supported the cause behind his donation.,He wanted to maintain his privacy.,False
+1,1184,The benefactor looked extremely excited.,cause,He wanted to maintain his privacy.,He supported the cause behind his donation.,True
+1,185,The woman felt ashamed of scar on her face.,effect,She explained the scar to strangers.,She hid the scar with makeup.,False
+0,1185,The woman was questioned about the scar on her face.,effect,She explained the scar to strangers.,She hid the scar with makeup.,True
+0,186,The doctor x-rayed the patient's arm.,effect,He discovered that the patient's arm was broken.,He put the patient's arm in a cast.,False
+0,1186,The doctor discovered the patient's arm was broken.,effect,He put the patient's arm in a cast.,He discovered that the patient's arm was broken.,True
+0,187,The boy filled the bucket with sand.,cause,He was building a sand castle.,He was collecting seashells in the sand.,False
+1,1187,The boy cut his hand in the sand.,cause,He was building a sand castle.,He was collecting seashells in the sand.,True
+1,188,The woman upgraded her computer hardware.,effect,She deleted old files on the computer.,She installed new software on the computer.,False
+0,1188,The woman wanted to sell her computer hardware.,effect,She deleted old files on the computer.,She installed new software on the computer.,True
+1,189,The girl performed in a dance recital.,effect,Her parents showed her how to dance.,Her parents came to watch the recital.,False
+0,1189,The girl never learned to dance.,effect,Her parents showed her how to dance.,Her parents came to watch the recital.,True
+0,190,The baby was wailing in his crib.,effect,The mother picked up the baby.,The baby crawled to the mother.,False
+1,1190,The baby's name was called.,effect,The mother picked up the baby.,The baby crawled to the mother.,True
+0,191,The woman had a religious awakening.,effect,She began going to church.,She began travelling abroad.,False
+1,1191,The woman wanted to change her environment.,effect,She began going to church.,She began travelling abroad.,True
+0,192,The bureau drawers were cluttered.,effect,I threw away unnecessary contents.,I locked the drawers shut.,False
+1,1192,The buerau drawers were opened.,effect,I threw away unnecessary contents.,I locked the drawers shut.,True
+0,193,The student flaunted his test grade to his classmates.,cause,He received a perfect score.,He feigned interest in the class.,False
+0,1193,The student hid his test grade from his classmates.,cause,He feigned interest in the class.,He received a perfect score.,True
+1,194,The boy felt homesick.,cause,He bickered with his sister.,He went away to camp.,False
+0,1194,The boy felt exhausted.,cause,He bickered with his sister.,He went away to camp.,True
+0,195,The rocket flew up into the sky.,cause,The girl launched it.,The girl designed it.,False
+0,1195,The rocket looked pretty.,cause,The girl designed it.,The girl launched it.,True
+1,196,The boy murmured his reply to his mother.,effect,His mother told him to whisper.,His mother told him to speak up.,False
+1,1196,The boy yelled his reply to his mother.,effect,His mother told him to speak up.,His mother told him to whisper.,True
+0,197,My flight got delayed.,cause,Tornadoes were sighted in the area.,I was held up at airport security.,False
+0,1197,My flight got rescheduled.,cause,I was held up at airport security.,Tornadoes were sighted in the area.,True
+0,198,The smoke alarm went off.,cause,I burnt my dinner.,I lit a candle.,False
+0,1198,The room became bright.,cause,I lit a candle.,I burnt my dinner.,True
+1,199,The vase broke.,effect,I stenciled it.,I glued it back together.,False
+1,1199,The vase had a nice shape.,effect,I glued it back together.,I stenciled it.,True
+1,200,The woman felt an electric shock.,cause,She pounded on the door.,She grabbed the doorknob.,False
+1,1200,The woman felt extremely fatigued.,cause,She grabbed the doorknob.,She pounded on the door.,True
+0,201,The man had lipstick on his cheek.,cause,The woman kissed him.,The woman made him blush.,False
+1,1201,The man had a grin on his face.,cause,The woman kissed him.,The woman made him blush.,True
+0,202,I jumped instinctively in fright.,cause,I sensed someone approaching me from behind.,I heard people chuckling in the adjacent room.,False
+1,1202,I woke up.,cause,I sensed someone approaching me from behind.,I heard people chuckling in the adjacent room.,True
+1,203,The gardener wanted his plants to flourish.,effect,He planted a variety of seeds.,He put fertilizer in the soil.,False
+0,1203,The gardener wanted more plants to flourish.,effect,He planted a variety of seeds.,He put fertilizer in the soil.,True
+0,204,A water pipe in the house burst.,cause,The pipe froze.,The water was unsanitary.,False
+1,1204,A water pipe in the house was leaking.,cause,The pipe froze.,The water was unsanitary.,True
+1,205,The waistband on my pants was loose.,effect,I put on a hat.,I put on a belt.,False
+0,1205,The sun shined so bright.,effect,I put on a hat.,I put on a belt.,True
+0,206,The company lost money.,cause,Some of its products were manufactured defectively.,Its products received positive consumer reviews.,False
+0,1206,The company sold more products.,cause,Its products received positive consumer reviews.,Some of its products were manufactured defectively.,True
+1,207,The tenants were evicted from the apartment.,cause,They got along with their landlord.,They neglected to pay their rent.,False
+1,1207,The tenants lease for the apartment was extended.,cause,They neglected to pay their rent.,They got along with their landlord.,True
+1,208,The man woke up with a toothache.,effect,He missed an appointment with the dentist.,He made an appointment with the dentist.,False
+1,1208,The man woke up late.,effect,He made an appointment with the dentist.,He missed an appointment with the dentist.,True
+1,209,The team lost the game.,cause,Their coach pumped them up.,Their best player was injured.,False
+0,1209,The team won the game.,cause,Their coach pumped them up.,Their best player was injured.,True
+0,210,The parents forbade their children from watching the movie. ,cause,The movie was rated R.,The movie was animated.,False
+0,1210,The parents allowed their children to watch the movie.,cause,The movie was animated.,The movie was rated R.,True
+1,211,The woman deleted the email.,cause,The sender requested a response from her.,The sender tried to solicit money from her.,False
+0,1211,The woman read the email.,cause,The sender requested a response from her.,The sender tried to solicit money from her.,True
+1,212,The police eliminated the woman from the list of suspects.,cause,The police interrogated her.,Her alibi checked out.,False
+1,1212,The police kept the woman on the list of suspects.,cause,Her alibi checked out.,The police interrogated her.,True
+1,213,The climbers reached the peak of the mountain.,effect,They encountered an avalanche.,They congratulated each other.,False
+1,1213,The climbers failed to reach the peak of the mountain.,effect,They congratulated each other.,They encountered an avalanche.,True
+0,214,The vandals threw a rock at the window.,effect,The window cracked.,The window fogged up.,False
+0,1214,The vandals blew cold air at the window.,effect,The window fogged up.,The window cracked.,True
+0,215,The fortune teller's revelations were convincing.,effect,She received many returning customers.,Many customers asked for refunds.,False
+1,1215,The fortune teller's revelations were false.,effect,She received many returning customers.,Many customers asked for refunds.,True
+1,216,The woman's makeup smeared.,cause,She brushed her hair.,She wiped her eyes.,False
+0,1216,The woman's head looked nice.,cause,She brushed her hair.,She wiped her eyes.,True
+0,217,The company's profits started to level off.,effect,It increased its marketing efforts for new products.,It moved its headquarters to a suburban location.,False
+0,1217,The company was seeking highly specialized talent.,effect,It moved its headquarters to a suburban location.,It increased its marketing efforts for new products.,True
+1,218,The student's answer on the exam was incorrect.,effect,The teacher added bonus points to the student's grade.,The teacher subtracted points off the student's grade.,False
+0,1218,The student's answer on the exam was extraordinary.,effect,The teacher added bonus points to the student's grade.,The teacher subtracted points off the student's grade.,True
+1,219,The girl wanted to demonstrate proper etiquette.,effect,She threw away her napkin after eating.,She put her napkin on her lap before eating.,False
+1,1219,The girl demonstrated poor etiquette.,effect,She put her napkin on her lap before eating.,She threw away her napkin after eating.,True
+0,220,The detective flashed his badge to the police officer.,effect,The police officer let the detective enter the crime scene.,The police officer confiscated the detective's badge.,False
+0,1220,The detective flashed his fake badge to the police officer.,effect,The police officer confiscated the detective's badge.,The police officer let the detective enter the crime scene.,True
+1,221,The girl wanted to make her mother happy.,effect,The girl ate the cookies her mother baked.,The girl picked a flower for her mother.,False
+1,1221,The girl wanted to make her mother happy for her effort.,effect,The girl picked a flower for her mother.,The girl ate the cookies her mother baked.,True
+1,222,The toddler started crying.,effect,Her parents took away her toy.,Her parents gave her a toy.,False
+0,1222,The toddler started being naught.,effect,Her parents took away her toy.,Her parents gave her a toy.,True
+0,223,The stranger cried out to me in a foreign language.,effect,I stared blankly at him.,I stopped to chat with him.,False
+0,1223,The stranger shouted insults at me in a foreign language.,effect,I stopped to chat with him.,I stared blankly at him.,True
+0,224,The man uncovered incriminating evidence against his enemy.,effect,The man blackmailed his enemy.,The man avoided his enemy.,False
+0,1224,The man discovered his enemy uncovered incriminating evidence against him.,effect,The man avoided his enemy.,The man blackmailed his enemy.,True
+1,225,The girl pushed herself off the top of the slide.,effect,She crawled up the slide.,She glided down the slide.,False
+1,1225,The girl wanted to get on top of the slide.,effect,She glided down the slide.,She crawled up the slide.,True
+0,226,My jaw dropped open.,cause,I was shocked.,I was unhappy.,False
+0,1226,My face dropped.,cause,I was unhappy.,I was shocked.,True
+0,227,The child disobeyed her parents.,effect,Her parents punished her.,Her parents hugged her.,False
+1,1227,The child obeyed her parents.,effect,Her parents punished her.,Her parents hugged her.,True
+0,228,The car looked filthy.,effect,The owner took it to the car wash.,He owner took it in for a paint job.,False
+1,1228,The car looked keyed.,effect,The owner took it to the car wash.,He owner took it in for a paint job.,True
+1,229,My friend paid for my ticket.,effect,I sought a refund.,I paid her back.,False
+1,1229,I paid for friend's my ticket.,effect,I paid her back.,I sought a refund.,True
+0,230,The woman was wrongly convicted for the crime.,cause,She was framed.,The jury was fair.,False
+0,1230,The woman was correctly convicted for the crime.,cause,The jury was fair.,She was framed.,True
+1,231,The girl applied the scissors to the paper.,effect,The paper crinkled.,The paper sliced apart.,False
+0,1231,The girl clenched the paper her in her fist.,effect,The paper crinkled.,The paper sliced apart.,True
+0,232,The woman visited her family.,cause,She missed them.,She distrusted them.,False
+1,1232,The woman refused to visit her family.,cause,She missed them.,She distrusted them.,True
+0,233,I burst into a fit of laughter.,effect,My eyes welled up with tears.,My teeth began to chatter.,False
+1,1233,I burst into a cold room.,effect,My eyes welled up with tears.,My teeth began to chatter.,True
+1,234,The school principal implemented a dress code.,effect,Students were expelled from school.,Students protested the decision.,False
+0,1234,The school principal effected the honor code.,effect,Students were expelled from school.,Students protested the decision.,True
+0,235,The balloon expanded.,cause,I blew into it.,I pricked it.,False
+0,1235,The balloon poped.,cause,I pricked it.,I blew into it.,True
+0,236,I wanted to lighten the mood of the conversation.,effect,I told a joke.,I remained quiet.,False
+0,1236,I wanted to tense up the mood of the conversation.,effect,I remained quiet.,I told a joke.,True
+0,237,The man broke his toe.,cause,He dropped a hammer on his foot.,He got a hole in his sock.,False
+1,1237,The man hid his feet.,cause,He dropped a hammer on his foot.,He got a hole in his sock.,True
+1,238,The man had an attack of conscience.,effect,He manipulated his friend.,He admitted his indiscretion.,False
+0,1238,The man had a dead conscience.,effect,He manipulated his friend.,He admitted his indiscretion.,True
+1,239,A fistfight broke out in the hall of the school.,effect,The principal called off classes for the day.,The principal suspended the students involved.,False
+0,1239,A gas tank burst in the hall of the school.,effect,The principal called off classes for the day.,The principal suspended the students involved.,True
+0,240,The photo albums collected dust in the attic.,cause,They remained untouched for years.,The family reminisced over the photos.,False
+0,1240,The photo album collection was treasured.,cause,The family reminisced over the photos.,They remained untouched for years.,True
+0,241,I got distracted from my conversation with the woman.,cause,Everyone in the room was talking.,The woman was telling a funny story.,False
+1,1241,I got hooked to my conversation with the woman.,cause,Everyone in the room was talking.,The woman was telling a funny story.,True
+0,242,I put coins in the washing machine at the laundromat.,effect,The machine powered on.,I ran out of laundry detergent.,False
+1,1242,I had too many clothes to wash at the laundromat.,effect,The machine powered on.,I ran out of laundry detergent.,True
+1,243,The family postponed the barbeque.,cause,It was a holiday weekend.,The forecast called for storms.,False
+1,1243,The family had the barbeque.,cause,The forecast called for storms.,It was a holiday weekend.,True
+0,244,Air leaked out of the beach ball.,cause,There was a hole in it.,It was inflated.,False
+0,1244,The beach ball bounced.,cause,It was inflated.,There was a hole in it.,True
+0,245,Our group's conversation gradually lulled to silence.,effect,I felt awkward.,I became enraged.,False
+1,1245,Our group's conversation gradually escalated.,effect,I felt awkward.,I became enraged.,True
+1,246,I clenched the candy wrapper in my fist.,effect,The wrapper ripped.,The wrapper crinkled.,False
+0,1246,I pulled apart the candy wrapper with my hands.,effect,The wrapper ripped.,The wrapper crinkled.,True
+1,247,The woman pressed down on the piano key.,effect,The key got stuck.,A sound played.,False
+0,1247,The woman dropped syrup on the piano.,effect,The key got stuck.,A sound played.,True
+1,248,The girl met her favorite actor.,effect,She went to see his new film.,She asked him for his autograph.,False
+1,1248,The girl saw a trailer of her favorite actor.,effect,She asked him for his autograph.,She went to see his new film.,True
+1,249,The vehicles travelled slowly.,cause,It was cloudy.,It was foggy.,False
+1,1249,The people carried the umbrellas.,cause,It was foggy.,It was cloudy.,True
+1,250,The chandelier shattered on the floor.,cause,The chandelier's lights flickered on and off.,The chandelier dropped from the ceiling.,False
+1,1250,The chandelier was removed from the ceiling.,cause,The chandelier dropped from the ceiling.,The chandelier's lights flickered on and off.,True
+1,251,The cat purred.,cause,It scratched me.,I petted it.,False
+1,1251,I snapped at the cat.,cause,I petted it.,It scratched me.,True
+1,252,The boy pushed his sister.,effect,They played hide and seek.,His sister tattled on him.,False
+1,1252,The boy found his sister.,effect,His sister tattled on him.,They played hide and seek.,True
+1,253,The man gained weight.,effect,He got his shoes shined.,He got his suit altered.,False
+1,1253,The man stepped in the mud.,effect,He got his suit altered.,He got his shoes shined.,True
+0,254,The clouds looked dark.,effect,I brought my umbrella to work.,I brought my laptop to work.,False
+1,1254,The cloud computer was blocked.,effect,I brought my umbrella to work.,I brought my laptop to work.,True
+1,255,The engine of the airplane was faulty.,effect,The pilot made an error.,The airplane crashed.,False
+0,1255,The passenger on the airplane made a distracting noise.,effect,The pilot made an error.,The airplane crashed.,True
+0,256,Cars moved to the shoulder of the road.,cause,A screaming ambulance approached.,The traffic light turned green.,False
+0,1256,Cars moved to the intersection of the road.,cause,The traffic light turned green.,A screaming ambulance approached.,True
+0,257,The boy lost hold of the bar of soap.,cause,The bar was slippery.,The bar emitted a fragrance.,False
+0,1257,The boy lost sniffed the bar of soap.,cause,The bar emitted a fragrance.,The bar was slippery.,True
+1,258,The button on my shirt fell off.,effect,I glued the button back on.,I sewed the button back on.,False
+0,1258,The button on my laptop fell off.,effect,I glued the button back on.,I sewed the button back on.,True
+1,259,The celebrity wore sunglasses.,cause,She wanted to thank her fans.,She wanted to avoid recognition.,False
+0,1259,The celebrity took off her sunglasses.,cause,She wanted to thank her fans.,She wanted to avoid recognition.,True
+0,260,My grandmother passed away.,effect,My family held a funeral.,My family held a reunion.,False
+0,1260,My grandmother passed by.,effect,My family held a reunion.,My family held a funeral.,True
+0,261,The police officer pulled over the celebrity.,effect,The celebrity offered the officer a bribe.,The celebrity sued the police officer.,False
+0,1261,The police officer pulled the celebrity by the wrist.,effect,The celebrity sued the police officer.,The celebrity offered the officer a bribe.,True
+0,262,The man revealed personal information to the therapist.,cause,He trusted the therapist.,He disagreed with the therapist.,False
+0,1262,The man withheld personal information from the therapist.,cause,He disagreed with the therapist.,He trusted the therapist.,True
+0,263,The man fell unconscious.,cause,The assailant struck the man in the head.,The assailant took the man's wallet.,False
+0,1263,The man lost the credit card.,cause,The assailant took the man's wallet.,The assailant struck the man in the head.,True
+0,264,I approached the man.,cause,He looked familiar.,He looked busy.,False
+1,1264,I did not approach the man.,cause,He looked familiar.,He looked busy.,True
+1,265,The leader received praise.,cause,He raised taxes.,He fought poverty.,False
+1,1265,The leader received opposition.,cause,He fought poverty.,He raised taxes.,True
+1,266,The man read the cartoon in the newspaper.,effect,He sipped coffee.,He chuckled.,False
+0,1266,The man felt cold while reading the newspaper.,effect,He sipped coffee.,He chuckled.,True
+0,267,My mailbox was overflowing with letters.,cause,I went on vacation for two weeks.,The lid on the mailbox broke.,False
+0,1267,The letters were blown from my mailbox.,cause,The lid on the mailbox broke.,I went on vacation for two weeks.,True
+0,268,The bananas ripened.,effect,We ate them.,We squeezed them.,False
+0,1268,The pimples ripened.,effect,We squeezed them.,We ate them.,True
+0,269,The chef pressed down on the dough.,effect,The dough flattened.,The dough crumbled.,False
+0,1269,The chef pressed down on the dry dough.,effect,The dough crumbled.,The dough flattened.,True
+1,270,The clay hardened.,cause,The potter rolled the clay into a ball.,The potter put the clay in the oven.,False
+0,1270,The clay took shape.,cause,The potter rolled the clay into a ball.,The potter put the clay in the oven.,True
+1,271,My feet were blistered.,cause,I went swimming.,I went hiking.,False
+1,1271,My skin was dry.,cause,I went hiking.,I went swimming.,True
+1,272,The woman betrayed her friend.,effect,Her friend sent her a greeting card.,Her friend cut off contact with her.,False
+1,1272,The woman stood by her friend.,effect,Her friend cut off contact with her.,Her friend sent her a greeting card.,True
+1,273,The man took notice of the woman.,cause,He had his back turned to her.,He caught a whiff of her perfume.,False
+1,1273,The man never noticed the woman.,cause,He caught a whiff of her perfume.,He had his back turned to her.,True
+1,274,The woman and her boyfriend got into a fight.,effect,They planned a vacation together.,They stopped seeing each other.,False
+1,1274,The woman and her boyfriend got engaged.,effect,They stopped seeing each other.,They planned a vacation together.,True
+0,275,The bully stuck his foot out in front of his classmate.,effect,The bully's classmate tripped.,The bully picked up his classmate.,False
+0,1275,The bully stuck did not like his classmate.,effect,The bully picked up his classmate.,The bully's classmate tripped.,True
+1,276,The man wanted to get revenge on his enemy.,effect,The man declared a truce with his enemy.,The man framed his enemy for a crime.,False
+0,1276,The man wanted to get peace with his enemy.,effect,The man declared a truce with his enemy.,The man framed his enemy for a crime.,True
+0,277,I drank a cup of coffee.,effect,My yawning ceased.,I nodded off to sleep.,False
+0,1277,I drank a glass of whisky.,effect,I nodded off to sleep.,My yawning ceased.,True
+0,278,The woman was mistaken for her sister.,cause,The woman looked like her sister.,The woman was close with her sister.,False
+1,1278,The woman invited her sister for coffee.,cause,The woman looked like her sister.,The woman was close with her sister.,True
+1,279,The man made an error in his calculations.,cause,He checked his work.,His work was hasty.,False
+0,1279,The man never made an error in his calculations.,cause,He checked his work.,His work was hasty.,True
+1,280,The woman's eyeglasses fogged up.,cause,She reclined by the pool.,She entered the sauna.,False
+0,1280,The woman left her eyeglasses on.,cause,She reclined by the pool.,She entered the sauna.,True
+1,281,The shopper wondered about the cost of the item.,effect,He decided to buy it.,He checked its price tag.,False
+0,1281,The shopper won a discount on the cost of the item.,effect,He decided to buy it.,He checked its price tag.,True
+1,282,The host of the trivia show called on the contestant for an answer.,cause,The contestant was in the lead.,The contestant rang the buzzer.,False
+0,1282,The host of the trivia show called on the contestant to pick a category.,cause,The contestant was in the lead.,The contestant rang the buzzer.,True
+0,283,The boy was afraid to go to bed.,cause,He watched a horror movie.,He turned on his nightlight.,False
+1,1283,The boy was struggling to fall asleep.,cause,He watched a horror movie.,He turned on his nightlight.,True
+1,284,The woman wanted to be a doctor.,effect,She visited the hospital.,She went to medical school.,False
+1,1284,The woman wanted to see a doctor.,effect,She went to medical school.,She visited the hospital.,True
+1,285,The boy found the television show boring.,effect,He recorded it.,He shut it off.,False
+1,1285,The boy found the television show interesting.,effect,He shut it off.,He recorded it.,True
+0,286,My daughter suffered an allergy attack.,effect,I took her to the emergency room.,I encouraged her to take deep breaths.,False
+0,1286,My daughter suffered an panic attack.,effect,I encouraged her to take deep breaths.,I took her to the emergency room.,True
+0,287,The boy had trouble buttoning his shirt.,effect,He asked his mother for help.,He refused to wear the shirt.,False
+0,1287,The boy had trouble buttoning his tight shirt.,effect,He refused to wear the shirt.,He asked his mother for help.,True
+1,288,I spit out my chewing gum.,cause,I blew a bubble with the gum.,The gum lost its flavor.,False
+0,1288,I enjoyed my chewing gum.,cause,I blew a bubble with the gum.,The gum lost its flavor.,True
+1,289,The boy painted a picture for his mother.,effect,His mother sold the picture to a gallery.,His mother hung the picture on the wall.,False
+0,1289,The mother no longer needed her son's picture.,effect,His mother sold the picture to a gallery.,His mother hung the picture on the wall.,True
+1,290,The competition ended.,effect,The teams got pumped up.,The teams shook hands.,False
+0,1290,The finals were approaching.,effect,The teams got pumped up.,The teams shook hands.,True
+1,291,The girl politely declined the hamburger.,cause,She liked fast food.,She was a vegetarian.,False
+1,1291,The girl politely accepted the hamburger.,cause,She was a vegetarian.,She liked fast food.,True
+1,292,I scrubbed the stain on the floor.,effect,I got dirt on the floor.,I got rid of the stain.,False
+0,1292,I smeared the stain on the floor.,effect,I got dirt on the floor.,I got rid of the stain.,True
+0,293,The documents contained important information.,effect,I kept them in a secure place.,I paper clipped them together.,False
+1,1293,The documents were loose.,effect,I kept them in a secure place.,I paper clipped them together.,True
+0,294,The egg splattered.,cause,I dropped it.,I boiled it.,False
+1,1294,The egg hardened.,cause,I dropped it.,I boiled it.,True
+0,295,The girl pushed her friend.,effect,Her friend fell over.,Her friend choked.,False
+1,1295,The girl strangled her friend.,effect,Her friend fell over.,Her friend choked.,True
+1,296,A group of teenagers crashed the party.,effect,The host of the party invited them in.,The host of the party kicked them out.,False
+1,1296,A group of teenagers helped organizing the party.,effect,The host of the party kicked them out.,The host of the party invited them in.,True
+1,297,The man took a shower.,cause,He opened a new bar of soap.,He was sweaty from working out.,False
+1,1297,The man felt clean.,cause,He was sweaty from working out.,He opened a new bar of soap.,True
+0,298,The screen on the laptop went black.,cause,The laptop's battery died.,The laptop's warranty expired.,False
+1,1298,The manufacturer wouldn't fix the screen on the laptop after it went black.,cause,The laptop's battery died.,The laptop's warranty expired.,True
+0,299,The book became a huge bestseller.,effect,It was adapted into a movie.,The author faded into obscurity.,False
+0,1299,The book became a huge failure.,effect,The author faded into obscurity.,It was adapted into a movie.,True
+1,300,The man felt thankful to be alive.,cause,His wife was diagnosed with cancer.,He was cured of cancer.,False
+1,1300,The man felt depressed.,cause,He was cured of cancer.,His wife was diagnosed with cancer.,True
+0,301,The woman wrote a check to the gas company.,cause,She received her monthly bill.,She preferred paying by cash.,False
+1,1301,The woman never used her credit card.,cause,She received her monthly bill.,She preferred paying by cash.,True
+0,302,The woman felt reluctant to switch careers.,cause,She made a lot of money in her current occupation.,She endured a lot of stress in her current occupation.,False
+0,1302,The woman quit her job recently.,cause,She endured a lot of stress in her current occupation.,She made a lot of money in her current occupation.,True
+1,303,The woman filed a restraining order against the man.,cause,The man called her.,The man stalked her.,False
+1,1303,The woman answered the phone.,cause,The man stalked her.,The man called her.,True
+0,304,The ocean tide was dangerous.,effect,The swimmers returned towards the shore.,The swimmers put on more sunscreen.,False
+1,1304,The sun shined very brightly.,effect,The swimmers returned towards the shore.,The swimmers put on more sunscreen.,True
+1,305,The woman refused a second beer.,cause,She was familiar with the bartender.,She was the designated driver for the night.,False
+0,1305,The woman stayed late in the bar.,cause,She was familiar with the bartender.,She was the designated driver for the night.,True
+1,306,I ran out of breath.,cause,I read several chapters of the book.,I climbed several flights of stairs.,False
+0,1306,I understood the story.,cause,I read several chapters of the book.,I climbed several flights of stairs.,True
+1,307,The woman was deemed mentally ill.,effect,She sought a career as a psychiatrist.,She was sent to a psychiatric institution.,False
+1,1307,The woman studied mental disorder treatment.,effect,She was sent to a psychiatric institution.,She sought a career as a psychiatrist.,True
+0,308,The sun emerged from the clouds.,effect,The woman took her sweater off.,The woman glanced at her watch.,False
+0,1308,The woman worried whether she would be late.,effect,The woman glanced at her watch.,The woman took her sweater off.,True
+1,309,The football coach lost his voice after the game.,cause,He whistled whenever a player scored a touchdown.,He yelled whenever a player fumbled the ball.,False
+0,1309,"The players called their coach ""The Flute"".",cause,He whistled whenever a player scored a touchdown.,He yelled whenever a player fumbled the ball.,True
+0,310,The woman complimented the man.,effect,He blushed.,He sneezed.,False
+0,1310,The man caught a cold.,effect,He sneezed.,He blushed.,True
+1,311,I applied pressure to the cut on my arm.,effect,It healed.,It stopped bleeding.,False
+1,1311,I applied ointment on my wound regularly.,effect,It stopped bleeding.,It healed.,True
+1,312,The woman had an infection.,effect,She washed her hands.,She took antibiotics.,False
+1,1312,The woman was about to cook.,effect,She took antibiotics.,She washed her hands.,True
+0,313,The woman was summoned for jury duty.,effect,She cancelled her appointments.,She contacted her lawyer.,False
+0,1313,The woman wanted a divorce. ,effect,She contacted her lawyer.,She cancelled her appointments.,True
+0,314,The woman fanned herself with her hand.,cause,The air conditioner in the room broke.,She installed the air conditioner in the room.,False
+0,1314,The woman's room is always cold.,cause,She installed the air conditioner in the room.,The air conditioner in the room broke.,True
+0,315,The doctors amputated the patient's leg.,cause,It was severely infected.,It was badly bruised.,False
+1,1315,The doctor put an ice pack on the leg.,cause,It was severely infected.,It was badly bruised.,True
+1,316,The girl stared at herself in the mirror.,cause,The mirror was smudged.,She felt self-conscious.,False
+1,1316,The girl could barely see her reflection.,cause,She felt self-conscious.,The mirror was smudged.,True
+0,317,The man was bitten by mosquitoes.,cause,He went camping in the woods.,He fell asleep on his couch.,False
+1,1317,The man felt unrested in the morning.,cause,He went camping in the woods.,He fell asleep on his couch.,True
+1,318,The woman presented her brother with a gift.,effect,Her brother refused to accept the gift.,Her brother unwrapped the gift.,False
+1,1318,The woman's brother did not like the gift.,effect,Her brother unwrapped the gift.,Her brother refused to accept the gift.,True
+1,319,The administrator cleared her throat.,effect,The meeting was postponed.,The meeting commenced.,False
+1,1319,Most members were unable to join.,effect,The meeting commenced.,The meeting was postponed.,True
+0,320,The children ran through the sprinkler.,cause,They were hot.,They ate popsicles.,False
+0,1320,The children had a toothache.,cause,They ate popsicles.,They were hot.,True
+0,321,The man needed coins to fill the parking meter.,effect,He searched under his car seats for loose change.,He begged people on the street for loose change.,False
+1,1321,The poor man recently lost his job.,effect,He searched under his car seats for loose change.,He begged people on the street for loose change.,True
+1,322,The customer thought the souvenir was overpriced.,effect,The vender sold it to him.,He bargained with the vendor.,False
+1,1322,The customer had enough money for the souvenir.,effect,He bargained with the vendor.,The vender sold it to him.,True
+0,323,The scientist gained recognition.,cause,She discovered a new species.,She received tenure at the university.,False
+0,1323,The scientist continued with her ongoing research.,cause,She received tenure at the university.,She discovered a new species.,True
+1,324,The car stopped at the crosswalk.,effect,The pedestrian waited on the sidewalk.,The pedestrian crossed the road.,False
+1,1324,The pedestrian crossing signal turned red.,effect,The pedestrian crossed the road.,The pedestrian waited on the sidewalk.,True
+0,325,The boy giggled uncontrollably.,cause,His brother tickled him.,His brother kicked him.,False
+1,1325,The boy started crying loudly.,cause,His brother tickled him.,His brother kicked him.,True
+0,326,My knees buckled on the stairs.,effect,I caught myself on the railing.,The railing came loose from the wall.,False
+0,1326,I pulled too hard on the railing.,effect,The railing came loose from the wall.,I caught myself on the railing.,True
+0,327,I went to bed.,cause,It was late.,It was a clear night.,False
+0,1327,I saw the stars.,cause,It was a clear night.,It was late.,True
+0,328,My friend was recovering from surgery.,effect,I brought her a card and flowers.,I dropped her off at the hospital.,False
+0,1328,My friend had to go for a health checkup.,effect,I dropped her off at the hospital.,I brought her a card and flowers.,True
+0,329,The DJ turned the music on.,effect,People began to dance.,People left the party.,False
+1,1329,The DJ did not play good music.,effect,People began to dance.,People left the party.,True
+1,330,The security guard replayed the surveillance footage.,cause,The surveillance camera was out of focus.,He noticed some suspicious activity.,False
+1,1330,The security guard could not identify the thief.,cause,He noticed some suspicious activity.,The surveillance camera was out of focus.,True
+1,331,I lingered in bed upon awakening.,cause,I was hungry.,It was Saturday.,False
+0,1331,My stomache started growling.,cause,I was hungry.,It was Saturday.,True
+0,332,The man lifted the heavy box.,effect,He put out his back.,He scratched his back.,False
+0,1332,The man was bitten by insects.,effect,He scratched his back.,He put out his back.,True
+0,333,The woman's purse was missing.,cause,She left it unsupervised.,It contained a lot of junk.,False
+1,1333,The woman emptied her mailbox.,cause,She left it unsupervised.,It contained a lot of junk.,True
+1,334,The woman suffered amnesia.,cause,She had an allergic reaction.,She got into a car accident.,False
+1,1334,The woman got a body rash.,cause,She got into a car accident.,She had an allergic reaction.,True
+1,335,I needed to get cash.,effect,I bought a wallet.,I went to the bank.,False
+0,1335,I needed to carry cash.,effect,I bought a wallet.,I went to the bank.,True
+1,336,The rider fell to the ground.,cause,The bull chased the rider.,The bull bucked the rider.,False
+0,1336,The rider ran at full speed.,cause,The bull chased the rider.,The bull bucked the rider.,True
+1,337,The boy wanted to be muscular.,effect,He played computer games.,He lifted weights.,False
+0,1337,The boy loved staying in his room.,effect,He played computer games.,He lifted weights.,True
+0,338,The scientist conducted an experiment.,effect,She validated her theory.,She fabricated her data.,False
+1,1338,The scientist could not finish her experiments on time.,effect,She validated her theory.,She fabricated her data.,True
+1,339,The milk stayed cold.,cause,It was pasteurized.,I stored it in the refrigerator.,False
+0,1339,The honey lasted longer.,cause,It was pasteurized.,I stored it in the refrigerator.,True
+0,340,The fussy baby calmed down.,cause,The parents shook a rattle in front of the baby.,The parents picked out a name for the baby.,False
+0,1340,The parents received a birth certificate.,cause,The parents picked out a name for the baby.,The parents shook a rattle in front of the baby.,True
+0,341,I put ice cubes in the hot soup.,effect,The soup cooled down.,The soup became thick.,False
+1,1341,I put flour in the soup.,effect,The soup cooled down.,The soup became thick.,True
+0,342,The girl shared her lunch with her friend.,cause,Her friend forgot to bring his lunch.,Her friend sat next to her at lunch.,False
+0,1342,The girl kept talking to her friend.,cause,Her friend sat next to her at lunch.,Her friend forgot to bring his lunch.,True
+0,343,The police closed the investigation.,cause,They apprehended the suspect.,The victim recovered.,False
+0,1343,The police continued the investigation.,cause,The victim recovered.,They apprehended the suspect.,True
+1,344,The rain subsided.,effect,I browsed the internet.,I went for a walk.,False
+1,1344,I wanted to check the weather forecast.,effect,I went for a walk.,I browsed the internet.,True
+0,345,The cup of tea was scalding hot.,effect,I blew on it.,I poured it out.,False
+0,1345,The water in tank was dirty.,effect,I poured it out.,I blew on it.,True
+1,346,The photograph faded.,cause,It was fake.,It was old.,False
+1,1346,The photograph was worthless.,cause,It was old.,It was fake.,True
+0,347,The boy got a black eye.,cause,The bully punched the boy.,The bully mocked the boy.,False
+0,1347,The boy felt humiliated.,cause,The bully mocked the boy.,The bully punched the boy.,True
+0,348,I misplaced my wallet.,effect,I retraced my steps.,I retrieved my phone.,False
+1,1348,I needed to call someone.,effect,I retraced my steps.,I retrieved my phone.,True
+0,349,The hunter ran out of ammunition.,effect,He reloaded the gun.,He aimed at the deer.,False
+0,1349,He wanted to show me antlers.,effect,He aimed at the deer.,He reloaded the gun.,True
+1,350,Marine life diminished.,cause,Boats sailed through the ocean.,Oil spilled into the ocean.,False
+0,1350,New countries were discovered.,cause,Boats sailed through the ocean.,Oil spilled into the ocean.,True
+1,351,I ran the ice cube under warm water.,effect,The ice cube stuck to my fingers.,The ice cube vanished.,False
+0,1351,I touched the ice cube.,effect,The ice cube stuck to my fingers.,The ice cube vanished.,True
+0,352,The customer came into the boutique.,cause,The window display caught her eye.,She left her wallet at home.,False
+0,1352,The customer was embarassed at the cash register.,cause,She left her wallet at home.,The window display caught her eye.,True
+1,353,The man drank water with his meal.,cause,His meal was cold.,His meal was spicy.,False
+0,1353,The man asked the waiter to reheat his meal.,cause,His meal was cold.,His meal was spicy.,True
+1,354,The woman stayed away from public places.,cause,She was intoxicated.,She was contagious.,False
+0,1354,The woman was not allowed to drive her car.,cause,She was intoxicated.,She was contagious.,True
+0,355,The putrid odor filled the room.,effect,I clamped my hand over my nose.,I put the rubber gloves on.,False
+1,1355,I got ready to clean the room.,effect,I clamped my hand over my nose.,I put the rubber gloves on.,True
+1,356,The employee missed work.,cause,Her family got in touch with her.,There was a death in her family.,False
+0,1356,The woman reconnected with distant relatives.,cause,Her family got in touch with her.,There was a death in her family.,True
+1,357,The magnet attracted the paperclip.,effect,The paperclip dropped from the magnet.,The paperclip stuck to the magnet.,False
+0,1357,The magnet was too weak to attract the paperclip.,effect,The paperclip dropped from the magnet.,The paperclip stuck to the magnet.,True
+1,358,The gardener pulled the weeds.,effect,The weeds produced seeds.,The weeds came out of the soil.,False
+1,1358,The gardener did not pull out the weeds.,effect,The weeds came out of the soil.,The weeds produced seeds.,True
+0,359,We ordered a pizza.,effect,The pizza was delivered.,The pizza got cold.,False
+0,1359,We ordered a pizza but did not eat it all.,effect,The pizza got cold.,The pizza was delivered.,True
+1,360,The teenager grew taller than his father.,cause,He joined the basketball team.,He went through a growth spurt.,False
+0,1360,The teenager made many new friends.,cause,He joined the basketball team.,He went through a growth spurt.,True
+0,361,The patient underwent the risky medical procedure.,cause,Specialists recommended the procedure.,The procedure was costly.,False
+1,1361,The patient could not afford the medical procedure.,cause,Specialists recommended the procedure.,The procedure was costly.,True
+1,362,The man caught his shirtsleeve on the rungs of the fence.,effect,He hopped the fence.,The sleeve ripped.,False
+1,1362,The man wearing a short-sleeved shirt ran away but there was a fence.,effect,The sleeve ripped.,He hopped the fence.,True
+0,363,The investigators deemed the man's death a suicide.,cause,He left a note.,He had children.,False
+1,1363,The investigators notified the family of the man's death.,cause,He left a note.,He had children.,True
+1,364,The computer crashed.,cause,I backed up my files.,I downloaded a virus.,False
+1,1364,I did not worry about my computer crashing.,cause,I downloaded a virus.,I backed up my files.,True
+0,365,The girl's mouth ached.,cause,She lost a tooth.,She swallowed her gum.,False
+1,1365,The girl worried about a clogged gut.,cause,She lost a tooth.,She swallowed her gum.,True
+0,366,The room was dim.,effect,I opened the blinds.,I washed the windows.,False
+1,1366,The room was dirty.,effect,I opened the blinds.,I washed the windows.,True
+0,367,The father put his daughter in her stroller.,cause,He was tired of carrying her.,She learned to walk.,False
+0,1367,The father took his daughter out of her stroller.,cause,She learned to walk.,He was tired of carrying her.,True
+1,368,The spy discovered the enemy's location.,cause,The spy was hired by the government.,The spy bugged the enemy's phone.,False
+1,1368,The spy had many fake passports.,cause,The spy bugged the enemy's phone.,The spy was hired by the government.,True
+1,369,The glasses on the table spilled.,cause,The child drew on the table.,The child yanked the tablecloth.,False
+1,1369,The tablecloth needed to be washed.,cause,The child yanked the tablecloth.,The child drew on the table.,True
+0,370,The water in the teapot started to boil.,effect,The teapot whistled.,The teapot cooled.,False
+0,1370,We forgot the water in the teapot.,effect,The teapot cooled.,The teapot whistled.,True
+1,371,The city re-elected the mayor.,cause,The city cut its budget.,The mayor fulfilled his promises.,False
+0,1371,The city had spent too much money.,cause,The city cut its budget.,The mayor fulfilled his promises.,True
+1,372,The woman exaggerated the details of the story.,cause,She felt shy.,She wanted attention.,False
+1,1372,The woman did not tell the story to anyone.,cause,She wanted attention.,She felt shy.,True
+0,373,The woman hit a midlife crisis.,effect,She went sky diving.,She retired.,False
+1,1373,The woman did not want to work anymore.,effect,She went sky diving.,She retired.,True
+1,374,The man went into denial about the tragedy.,effect,He got over it easily.,He refused to talk about it.,False
+0,1374,The man dealt well with the tragedy.,effect,He got over it easily.,He refused to talk about it.,True
+1,375,The man grieved.,cause,His wife criticized him.,His mother passed away.,False
+1,1375,The man yelled at her.,cause,His mother passed away.,His wife criticized him.,True
+1,376,The girl had a phobia of dogs.,cause,She rescued an abandoned dog.,She was bitten by a dog.,False
+1,1376,The girl got yet another dog.,cause,She was bitten by a dog.,She rescued an abandoned dog.,True
+1,377,I made a resolution to eat a healthy diet.,effect,I attended a yoga class.,I bought fruits and vegetables.,False
+1,1377,I made a resolution to become fitter.,effect,I bought fruits and vegetables.,I attended a yoga class.,True
+1,378,The patient went into a coma.,cause,He suffered emotional trauma.,He suffered brain damage.,False
+0,1378,The patient went into a fugue state.,cause,He suffered emotional trauma.,He suffered brain damage.,True
+1,379,The friends' dinnertime conversation turned to politics.,effect,The conversation quieted down.,A debate erupted.,False
+1,1379,The friends' ran out of things to talk about.,effect,A debate erupted.,The conversation quieted down.,True
+1,380,The woman spotted her friend from across the room.,cause,The woman escaped.,The woman waved.,False
+0,1380,The woman was not arrested by police.,cause,The woman escaped.,The woman waved.,True
+0,381,The mother needed help looking after her children.,effect,She sent the children to daycare.,She gave up custody of the children.,False
+1,1381,The mother needed help looking after her children.,effect,She sent the children to daycare.,She gave up custody of the children.,True
+1,382,The driver honked her horn.,cause,She made a right turn at the light.,Another car swerved into her lane.,False
+0,1382,The driver check her rear mirror for cyclists.,cause,She made a right turn at the light.,Another car swerved into her lane.,True
+0,383,The man wanted to save money.,effect,He cut back on making frivolous purchases.,He withdrew money from his savings account.,False
+0,1383,The man wanted to spend money.,effect,He withdrew money from his savings account.,He cut back on making frivolous purchases.,True
+1,384,I put shoes on.,cause,The paint on the walls was wet.,The floor contained broken glass.,False
+0,1384,The windows were left open.,cause,The paint on the walls was wet.,The floor contained broken glass.,True
+1,385,The librarian located the book in the stacks.,cause,The book was checked out.,I requested the librarian's help.,False
+1,1385,The librarian told me that I couldn't borrow the book.,cause,I requested the librarian's help.,The book was checked out.,True
+0,386,The mother became eye level with her son.,cause,She squatted down.,She held his hand.,False
+1,1386,The son had to walk as fast as his mother.,cause,She squatted down.,She held his hand.,True
+0,387,I packed up my belongings.,cause,I was moving out of my apartment.,I was hunting for a new apartment.,False
+1,1387,I called several realtors.,cause,I was moving out of my apartment.,I was hunting for a new apartment.,True
+1,388,The boy mimicked his older brother.,cause,The boy wrestled with his older brother.,The boy looked up to his older brother.,False
+1,1388,The boy broke his arm.,cause,The boy looked up to his older brother.,The boy wrestled with his older brother.,True
+0,389,The girl desired her parent's approval.,effect,She obeyed her parent's rules.,She ran away from home.,False
+1,1389,The girl hated her parents.,effect,She obeyed her parent's rules.,She ran away from home.,True
+0,390,The truck crashed into the motorcycle on the bridge.,effect,The motorcyclist died.,The bridge collapsed.,False
+1,1390,The truck crashed into the main pillar of the bridge.,effect,The motorcyclist died.,The bridge collapsed.,True
+0,391,The retail shop shut down.,cause,Its sales were lagging.,It renewed its lease.,False
+0,1391,The retail shop stayed open for another year.,cause,It renewed its lease.,Its sales were lagging.,True
+1,392,The swimmer won the race.,effect,Her team lost the meet.,She received a gold medal.,False
+0,1392,The swimmer did not win the race.,effect,Her team lost the meet.,She received a gold medal.,True
+0,393,Air pollution in the city worsened.,cause,Factories increased their production.,Factories shut down.,False
+0,1393,Air qualtity in the city improved.,cause,Factories shut down.,Factories increased their production.,True
+0,394,The mother scolded her daughter.,cause,Her daughter burped at the kitchen table.,Her daughter set the kitchen table.,False
+1,1394,The mother praised her daughter.,cause,Her daughter burped at the kitchen table.,Her daughter set the kitchen table.,True
+0,395,I excused myself from the group.,cause,My phone rang.,I turned off my phone.,False
+0,1395,I did not get any calls.,cause,I turned off my phone.,My phone rang.,True
+1,396,The skier slipped on the slope.,cause,She dropped her ski poles.,She hit a patch of ice.,False
+0,1396,The skier balanced only with her body.,cause,She dropped her ski poles.,She hit a patch of ice.,True
+0,397,The print on the brochure was tiny.,effect,The man put his glasses on.,The man retrieved a pen from his pocket.,False
+1,1397,The man wanted to make a note.,effect,The man put his glasses on.,The man retrieved a pen from his pocket.,True
+1,398,I flipped the light switch up and down.,effect,The light faded.,The light flickered.,False
+1,1398,I turned the light switch off.,effect,The light flickered.,The light faded.,True
+1,399,The man's watch was broken.,effect,He waited at the bus stop.,He asked a stranger for the time.,False
+1,1399,The man arrived early.,effect,He asked a stranger for the time.,He waited at the bus stop.,True
+1,400,The soldiers were concealed in the brush.,cause,They were armed with rifles.,They wore camouflage uniforms.,False
+0,1400,The soldiers had a lot of ammunition.,cause,They were armed with rifles.,They wore camouflage uniforms.,True
+0,401,The man turned on the faucet.,effect,Water flowed from the spout.,The toilet filled with water.,False
+1,1401,The man flushed repeatedly.,effect,Water flowed from the spout.,The toilet filled with water.,True
+0,402,The girl found a bug in her cereal.,effect,She lost her appetite.,She poured milk in the bowl.,False
+1,1402,The girl wanted to eat cereal.,effect,She lost her appetite.,She poured milk in the bowl.,True
+0,403,The woman retired.,effect,She received her pension.,She paid off her mortgage.,False
+0,1403,The woman won the lottery.,effect,She paid off her mortgage.,She received her pension.,True
+1,404,I wanted to conserve energy.,effect,I swept the floor in the unoccupied room.,I shut off the light in the unoccupied room.,False
+0,1404,My friend wanted to stay overnight.,effect,I swept the floor in the unoccupied room.,I shut off the light in the unoccupied room.,True
+0,405,The hamburger meat browned.,cause,The cook grilled it.,The cook froze it.,False
+1,1405,The hamburger meat can be stored for a long time.,cause,The cook grilled it.,The cook froze it.,True
+0,406,I doubted the salesman's pitch.,effect,I turned his offer down.,He persuaded me to buy the product.,False
+0,1406,I salesman's pitch was very good.,effect,He persuaded me to buy the product.,I turned his offer down.,True
+1,407,I decided to stay home for the night.,cause,My friends urged me to go out.,The forecast called for storms.,False
+0,1407,I decided not to stay home.,cause,My friends urged me to go out.,The forecast called for storms.,True
+1,408,My eyes became red and puffy.,cause,I was laughing.,I was sobbing.,False
+0,1408,My cheeks became red and puffy.,cause,I was laughing.,I was sobbing.,True
+1,409,The flame on the candle went out.,cause,I put a match to the wick.,I blew on the wick.,False
+0,1409,The candle lit up.,cause,I put a match to the wick.,I blew on the wick.,True
+1,410,The man drank heavily at the party.,effect,He had a runny nose the next day.,He had a headache the next day.,False
+0,1410,The man caught a cold on his way home.,effect,He had a runny nose the next day.,He had a headache the next day.,True
+0,411,The bowling ball knocked over the bowling pins.,cause,The man rolled the bowling ball down the alley.,The man dropped the bowling ball on his foot.,False
+0,1411,The bowling ball did not knock over any bowling pins.,cause,The man dropped the bowling ball on his foot.,The man rolled the bowling ball down the alley.,True
+1,412,The community learned of the man's death.,cause,His family buried him in the cemetery.,His obituary appeared in the newspaper.,False
+0,1412,The man did not get the burial at sea he wanted.,cause,His family buried him in the cemetery.,His obituary appeared in the newspaper.,True
+1,413,My computer crashed.,effect,I installed new speakers.,I lost all my data.,False
+0,1413,My computer's sound didn't work.,effect,I installed new speakers.,I lost all my data.,True
+1,414,The woman resigned from her job.,cause,She aspired to hold an executive position in the firm.,She believed her superiors were acting unethically.,False
+0,1414,The woman acquired an additional qualification for her job.,cause,She aspired to hold an executive position in the firm.,She believed her superiors were acting unethically.,True
+0,415,The player caught the ball.,cause,Her teammate threw it to her.,Her opponent tried to intercept it.,False
+0,1415,The player could not see the ball.,cause,Her opponent tried to intercept it.,Her teammate threw it to her.,True
+1,416,The judge pounded the gavel.,cause,The jury announced its verdict.,The courtroom broke into uproar.,False
+0,1416,The defendant listened anxiously.,cause,The jury announced its verdict.,The courtroom broke into uproar.,True
+0,417,The woman banished the children from her property.,cause,The children trampled through her garden.,The children hit a ball into her yard.,False
+0,1417,The children rang the bell at the woman's house.,cause,The children hit a ball into her yard.,The children trampled through her garden.,True
+1,418,The kidnappers released the hostage.,cause,They escaped from jail.,They accepted ransom money.,False
+1,1418,There was a nationwide manhunt for the kidnappers.,cause,They accepted ransom money.,They escaped from jail.,True
+0,419,The cook's eyes watered.,cause,He cut an onion.,He ran out of onions.,False
+1,1419,The cook went to the market.,cause,He cut an onion.,He ran out of onions.,True
+1,420,The woman ran her finger under cold water.,cause,She put a diamond ring on her finger.,She burned her finger on the toaster.,False
+1,1420,The woman got ready for a night out.,cause,She burned her finger on the toaster.,She put a diamond ring on her finger.,True
+0,421,The student misspelled the word.,effect,The teacher corrected her.,The teacher dismissed her.,False
+1,1421,The student felt sick and wanted to go home.,effect,The teacher corrected her.,The teacher dismissed her.,True
+0,422,I regained composure from my fit of anger.,cause,I took deep breaths.,My heart pounded.,False
+0,1422,I noticed that I was very nervous.,cause,My heart pounded.,I took deep breaths.,True
+1,423,I put my hands under the running faucet.,effect,The water splashed in my face.,The soap rinsed off my hands.,False
+1,1423,I put my head under the running faucet.,effect,The soap rinsed off my hands.,The water splashed in my face.,True
+0,424,The man dressed in his best suit.,cause,He scheduled a meeting with an important client.,His wife bought him a new tie.,False
+0,1424,The man was disappointed about his birthday present.,cause,His wife bought him a new tie.,He scheduled a meeting with an important client.,True
+0,425,The man confessed his love for the woman.,effect,The woman rejected him.,The woman envied him.,False
+0,1425,The man showed his new car to the woman.,effect,The woman envied him.,The woman rejected him.,True
+1,426,The driver got a flat tire.,cause,He went over the speed limit.,He ran over a nail.,False
+0,1426,The driver got a ticket.,cause,He went over the speed limit.,He ran over a nail.,True
+1,427,My view of the movie screen was blocked.,cause,The couple behind me was whispering.,A tall person was sitting in front of me.,False
+0,1427,I could not enjoy the movie's beautiful soundtrack.,cause,The couple behind me was whispering.,A tall person was sitting in front of me.,True
+1,428,The driver turned on the car's headlights.,cause,He heard thunder.,The sun went down.,False
+0,1428,The driver pulled up the roof of his convertible.,cause,He heard thunder.,The sun went down.,True
+0,429,The girl refused to eat her vegetables.,effect,Her father took away her dessert.,Her father told her to drink her milk.,False
+1,1429,The girl was thirsty.,effect,Her father took away her dessert.,Her father told her to drink her milk.,True
+0,430,The woman covered her mouth with her hand.,cause,She sneezed.,She exhaled.,False
+1,1430,The woman's friend noticed her bad breath.,cause,She sneezed.,She exhaled.,True
+0,431,The secretary put the caller on hold.,effect,The caller waited on the line.,The caller's phone lost reception.,False
+1,1431,The caller drove through a long tunnel.,effect,The caller waited on the line.,The caller's phone lost reception.,True
+0,432,The woman walked with crutches.,cause,She broke her leg.,She shaved her legs.,False
+0,1432,The woman's legs were smooth.,cause,She shaved her legs.,She broke her leg.,True
+0,433,I coughed.,cause,I inhaled smoke.,I lowered my voice.,False
+0,1433,Only the person next to me could hear me speak.,cause,I lowered my voice.,I inhaled smoke.,True
+0,434,The clock chimed.,cause,It was the top of the hour.,The hour seemed to drag on.,False
+1,1434,He was tired and stared at the clock.,cause,It was the top of the hour.,The hour seemed to drag on.,True
+0,435,The chef hit the egg on the side of the bowl.,effect,The egg cracked.,The egg rotted.,False
+1,1435,The chef forgot to put the egg in the fridge.,effect,The egg cracked.,The egg rotted.,True
+1,436,The police searched the offender's car.,cause,They were trying to elicit a confession.,They were looking for illegal drugs.,False
+0,1436,The police tortured the suspect.,cause,They were trying to elicit a confession.,They were looking for illegal drugs.,True
+1,437,The couple travelled south for the winter.,cause,They were separated.,They were retired.,False
+1,1437,The couple did not live together.,cause,They were retired.,They were separated.,True
+0,438,The man felt obligated to attend the event.,cause,He promised his friend that he would go.,He turned down his friend's invitation to go.,False
+1,1438,The friend was anggry at the man.,cause,He promised his friend that he would go.,He turned down his friend's invitation to go.,True
+1,439,The bride got cold feet before the wedding.,effect,The wedding guests brought gifts.,She called the wedding off.,False
+1,1439,The bride made a wishlist.,effect,She called the wedding off.,The wedding guests brought gifts.,True
+0,440,The man grew old.,effect,His hair turned gray.,He sold his belongings.,False
+1,1440,The man grew tired of having so many things.,effect,His hair turned gray.,He sold his belongings.,True
+0,441,The friends decided to share the hamburger.,effect,They cut the hamburger in half.,They ordered fries with the hamburger.,False
+1,1441,The son told his parents that a hamburger is not enough.,effect,They cut the hamburger in half.,They ordered fries with the hamburger.,True
+0,442,I twisted the cap off the soda bottle.,effect,The soda fizzed.,The soda leaked out.,False
+1,1442,The soda bottle had a hole.,effect,The soda fizzed.,The soda leaked out.,True
+0,443,The pair of students came under scrutiny by the teacher.,cause,Their responses on the assignment were identical.,The students both received excellent grades.,False
+0,1443,The teacher praised the pair of students.,cause,The students both received excellent grades.,Their responses on the assignment were identical.,True
+0,444,The student was in a rush to get to school on time.,effect,He left his assignment at home.,He brought his lunch to school.,False
+0,1444,The student enjoyed cooking.,effect,He brought his lunch to school.,He left his assignment at home.,True
+0,445,The journalist wrote a biography about the humanitarian's life.,cause,The journalist was intrigued by the humanitarian's work.,The humanitarian was difficult for the journalist to interview.,False
+1,1445,The journalist did not write about the humanitarian.,cause,The journalist was intrigued by the humanitarian's work.,The humanitarian was difficult for the journalist to interview.,True
+0,446,The man defied the authorities of the church.,effect,He was excommunicated from the church.,He donated money to the church.,False
+1,1446,The man is a long-time member of the church.,effect,He was excommunicated from the church.,He donated money to the church.,True
+1,447,The woman's hair fell in her face.,effect,She lathered shampoo into her hair.,She pulled her hair back with a clip.,False
+1,1447,The woman began to wash her hair.,effect,She pulled her hair back with a clip.,She lathered shampoo into her hair.,True
+0,448,The ring on my finger got stuck.,cause,My finger swelled.,I chipped my fingernail.,False
+1,1448,I cut my nails.,cause,My finger swelled.,I chipped my fingernail.,True
+0,449,I pulled the rubber band.,effect,It stretched.,It flung across the room.,False
+0,1449,I shot the rubber band.,effect,It flung across the room.,It stretched.,True
+1,450,I pressed my hand into the wet cement.,effect,Cracks emerged in the cement.,My handprint dried in the cement.,False
+1,1450,The hot sun shined onto the cement all summer.,effect,My handprint dried in the cement.,Cracks emerged in the cement.,True
+1,451,My skin broke out into a rash.,cause,I eradicated the poison ivy from my yard.,I brushed against poison ivy in my yard.,False
+0,1451,I no longer broke out into a rash.,cause,I eradicated the poison ivy from my yard.,I brushed against poison ivy in my yard.,True
+1,452,My subscription to the magazine expired.,effect,I discarded the new issue.,I stopped receiving new issues.,False
+0,1452,I already received a copy of the new magazine.,effect,I discarded the new issue.,I stopped receiving new issues.,True
+1,453,The detective revealed an anomaly in the case.,effect,He finalized his theory.,He scrapped his theory.,False
+1,1453,The detective found the last piece of evidence in the case.,effect,He scrapped his theory.,He finalized his theory.,True
+1,454,The boy threw a temper tantrum.,cause,He shared his toys with his brother.,His brother took his toys from him.,False
+1,1454,The boy had someone to play with.,cause,His brother took his toys from him.,He shared his toys with his brother.,True
+1,455,The child learned how to read.,cause,He skipped a grade in school.,He began attending school.,False
+1,1455,The child was much smaller than his classmates.,cause,He began attending school.,He skipped a grade in school.,True
+0,456,The boy skipped dinner.,cause,He ate a big lunch.,His mother cooked his favorite meal.,False
+0,1456,The boy rushed home for dinner.,cause,His mother cooked his favorite meal.,He ate a big lunch.,True
+1,457,The woman lavished her friend with flattery.,cause,She was irritated with her friend's whining.,She wanted to ask her friend for a favor.,False
+0,1457,The woman yelled at her friend.,cause,She was irritated with her friend's whining.,She wanted to ask her friend for a favor.,True
+0,458,The key was missing from my pants pocket.,cause,The pocket had a hole.,The pants were new.,False
+1,1458,The pants had no defects.,cause,The pocket had a hole.,The pants were new.,True
+0,459,The man fainted.,cause,He ran a marathon.,He took a nap.,False
+0,1459,The man felt refreshed.,cause,He took a nap.,He ran a marathon.,True
+1,460,The man lost the competition.,cause,He intimidated his competitors.,The competition was sabotaged.,False
+1,1460,The man won the competition.,cause,The competition was sabotaged.,He intimidated his competitors.,True
+1,461,The mother called an ambulance.,cause,Her son lost his cat.,Her son fell out of his bed.,False
+1,1461,The mother called all neighbors.,cause,Her son fell out of his bed.,Her son lost his cat.,True
+0,462,The driver slammed on his brakes.,cause,A deer appeared on the road.,The car radio shut off.,False
+0,1462,Everybody in the car stopped singing along.,cause,The car radio shut off.,A deer appeared on the road.,True
+1,463,The lock opened.,cause,I made a duplicate of the key.,I turned the key in the lock.,False
+1,1463,I was less worried about losing the key.,cause,I turned the key in the lock.,I made a duplicate of the key.,True
+1,464,I put rubber gloves on.,cause,I was preparing to wash my hands.,I was preparing to clean the bathroom.,False
+1,1464,I took off the rubber gloves.,cause,I was preparing to clean the bathroom.,I was preparing to wash my hands.,True
+1,465,The animal species became endangered.,cause,Their predators went extinct.,Their habitat was destroyed.,False
+0,1465,The animal species became populous.,cause,Their predators went extinct.,Their habitat was destroyed.,True
+0,466,The man perceived that the woman looked different.,cause,The woman got her hair cut.,The woman wore a bracelet.,False
+1,1466,The man noticed that the woman likes jewelry.,cause,The woman got her hair cut.,The woman wore a bracelet.,True
+1,467,The student forgot to do her assignment.,effect,The teacher promoted her to the next grade.,She made up an excuse to tell the teacher.,False
+1,1467,The student got full points on all exams.,effect,She made up an excuse to tell the teacher.,The teacher promoted her to the next grade.,True
+0,468,The dog barked.,cause,A knock sounded at the door.,The cat lounged on the couch.,False
+1,1468,The visitor used the old door knocker instead of the door bell.,cause,A knock sounded at the door.,The cat lounged on the couch.,True
+0,469,Plans were announced to replace a local park with a shopping mall.,effect,Environmentalists started a petition.,Environmentalists produced a documentary.,False
+0,1469,An old coal mine was turned into a beautiful park.,effect,Environmentalists produced a documentary.,Environmentalists started a petition.,True
+0,470,The couple was happy to see each other.,effect,They kissed.,They rested.,False
+1,1470,The couple was very tired.,effect,They kissed.,They rested.,True
+1,471,The woman asked the man to leave.,cause,He thanked her.,He insulted her.,False
+0,1471,The woman made the man a compliment.,cause,He thanked her.,He insulted her.,True
+0,472,The tree branch landed in the river.,effect,The branch moved downstream.,The river's current became stronger.,False
+1,1472,It rained a lot in the area around the river.,effect,The branch moved downstream.,The river's current became stronger.,True
+1,473,The teacher assigned homework to the students.,effect,The students passed notes.,The students groaned.,False
+1,1473,The teacher turned his back to the class.,effect,The students groaned.,The students passed notes.,True
+1,474,The seasons changed from summer to autumn.,effect,People evacuated their homes.,Leaves fell from the trees.,False
+0,1474,There was a big flood last autumn.,effect,People evacuated their homes.,Leaves fell from the trees.,True
+1,475,The politician was convicted of fraud.,effect,He campaigned for re-election.,He was removed from office.,False
+0,1475,The politician was very popular.,effect,He campaigned for re-election.,He was removed from office.,True
+0,476,I pushed the wagon.,effect,The wagon wheels spun forward.,The objects in the wagon fell out.,False
+0,1476,I opened the door of the wagon.,effect,The objects in the wagon fell out.,The wagon wheels spun forward.,True
+0,477,The lobbyist persuaded the legislature to support the bill.,effect,The legislature passed the bill.,The president vetoed the bill.,False
+1,1477,The lobbyist persuaded the president that the bill was bad for business.,effect,The legislature passed the bill.,The president vetoed the bill.,True
+0,478,My closet was messy.,effect,I organized it.,I decorated it.,False
+1,1478,My room looked boring.,effect,I organized it.,I decorated it.,True
+0,479,I stayed up late.,effect,I was tired in the morning.,I had vivid dreams that night.,False
+0,1479,I saw a scary movie.,effect,I had vivid dreams that night.,I was tired in the morning.,True
+1,480,The man's pocket jingled as he walked.,cause,He sewed the hole in his pocket.,His pocket was filled with coins.,False
+0,1480,The man did not lose coins in his pocket anymore.,cause,He sewed the hole in his pocket.,His pocket was filled with coins.,True
+1,481,Everyone in the class turned to stare at the student.,cause,The student took notes.,The student's phone rang.,False
+0,1481,The teacher covered a lot of material.,cause,The student took notes.,The student's phone rang.,True
+0,482,The horse bucked.,cause,A fly bit the horse.,The rider stroked the horse.,False
+0,1482,The horse calmed down.,cause,The rider stroked the horse.,A fly bit the horse.,True
+0,483,The jewelry thieves were caught.,effect,The stolen jewelry was returned to its owners.,The cost of the stolen jewelry was calculated.,False
+1,1483,The jewelry thieves were never caught.,effect,The stolen jewelry was returned to its owners.,The cost of the stolen jewelry was calculated.,True
+1,484,Political violence broke out in the nation.,effect,Many citizens relocated to the capitol.,Many citizens took refuge in other territories.,False
+1,1484,Political violence finally ended in the nation.,effect,Many citizens took refuge in other territories.,Many citizens relocated to the capitol.,True
+1,485,The woman was arrested.,cause,She checked into rehab.,She committed assault.,False
+0,1485,The woman was an alcoholic.,cause,She checked into rehab.,She committed assault.,True
+0,486,The woman read the newspaper.,effect,She discovered the outcome of the election.,She casted a vote in the election.,False
+0,1486,The woman went to the polling station.,effect,She casted a vote in the election.,She discovered the outcome of the election.,True
+1,487,The sick child coughed on his friend.,effect,His friend sneezed.,His friend got sick.,False
+1,1487,The child sprinkled pepper in his friend's face.,effect,His friend got sick.,His friend sneezed.,True
+1,488,The couple got engaged.,effect,They took some time apart.,They planned a wedding.,False
+1,1488,The couple had a big fight.,effect,They planned a wedding.,They took some time apart.,True
+1,489,The woman contacted the real estate agent.,cause,The woman needed to clean her house.,The woman planned to buy a condo.,False
+1,1489,The woman contacted the maid service.,cause,The woman planned to buy a condo.,The woman needed to clean her house.,True
+1,490,The man won the lottery.,effect,He owed money.,He became rich.,False
+1,1490,The man bought more than he could afford.,effect,He became rich.,He owed money.,True
+1,491,I lit the candle.,effect,The wax on the candle hardened.,Wax dripped off the candle.,False
+0,1491,The candle burned out some time ago.,effect,The wax on the candle hardened.,Wax dripped off the candle.,True
+0,492,I spent the day at the pool.,effect,My face got sunburned.,I sprained my ankle.,False
+1,1492,I slipped at the pool.,effect,My face got sunburned.,I sprained my ankle.,True
+1,493,The man received a parking ticket.,cause,He parallel parked on the street.,The parking meter expired.,False
+1,1493,The man saw an empty parking spot.,cause,The parking meter expired.,He parallel parked on the street.,True
+0,494,The woman became famous.,effect,Photographers followed her.,Her family avoided her.,False
+1,1494,The woman became senile.,effect,Photographers followed her.,Her family avoided her.,True
+1,495,The girl wanted to wear earrings.,effect,She got a tattoo.,She got her ears pierced.,False
+0,1495,The girl wanted to have a symbol on her arm.,effect,She got a tattoo.,She got her ears pierced.,True
+0,496,My ears were ringing.,cause,I went to a concert.,I went to a museum.,False
+0,1496,My mind was full of paintings.,cause,I went to a museum.,I went to a concert.,True
+1,497,I tidied up my house.,cause,I was swamped with work.,I was expecting company.,False
+1,1497,I did not clean up my house.,cause,I was expecting company.,I was swamped with work.,True
+1,498,The airline mishandled my luggage.,effect,They cancelled my flight.,They offered me compensation.,False
+1,1498,The airline went bankrupt.,effect,They offered me compensation.,They cancelled my flight.,True
+0,499,The computer was expensive to fix.,effect,I bought a new one.,I got it repaired.,False
+0,1499,The computer was cheap to fix.,effect,I got it repaired.,I bought a new one.,True
+0,500,The woman was in a bad mood.,effect,She told her friend to leave her alone.,She engaged in small talk with her friend.,False
+0,1500,The woman was in a good mood.,effect,She engaged in small talk with her friend.,She told her friend to leave her alone.,True
